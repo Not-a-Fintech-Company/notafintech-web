@@ -74,7 +74,7 @@ wrangler.jsonc           # Local Wrangler CLI deploys only — Git-connected Pag
 
 `main` only accepts PRs with passing checks. Release with a **merge commit**, not a squash, so the two branches keep a shared history. If something lands on `main` directly (a hotfix or a Dependabot security PR), merge `main` back into `staging` afterwards.
 
-Staging differs from production in two ways: `public/_headers` sends `X-Robots-Tag: noindex` on the staging hostname, and `BaseLayout.astro` omits analytics when `CF_PAGES_BRANCH` is anything other than `main`. Staging is publicly reachable, so don't put confidential drafts there.
+Staging differs from production in two ways, both keyed on `CF_PAGES_BRANCH` being anything other than `main`: `BaseLayout.astro` adds a `noindex` meta tag to every page and omits analytics. `public/_headers` also sends `X-Robots-Tag: noindex` on the staging hostname, which covers PDFs and other non-HTML files. Don't block staging in `robots.txt`: crawlers have to fetch a page to see its `noindex`. Staging is publicly reachable, so don't put confidential drafts there.
 
 ## Deploying to Cloudflare Pages
 

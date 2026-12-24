@@ -201,7 +201,7 @@ Both load `async` and use `is:inline` directives. They are omitted when `CF_PAGE
 
 **Host**: Cloudflare Pages with Git integration.
 - **Production**: `main` → `www.notafintech.co`. PR-only, with required checks; release by merging a `staging` → `main` PR with a merge commit
-- **Staging**: `staging` → `staging.notafintech.co` (noindex via `_headers`, no analytics). Feature branches target `staging`, not `main`
+- **Staging**: `staging` → `staging.notafintech.co` (noindex via meta tag + `_headers`, no analytics). Feature branches target `staging`, not `main`
 - **Project name**: `notafintech` (on Cloudflare)
 - **Build command**: `npm run build`
 - **Build output directory**: `dist`

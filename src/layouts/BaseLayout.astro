@@ -31,9 +31,10 @@ const {
 } = Astro.props;
 
 // Cloudflare Pages sets CF_PAGES_BRANCH at build time. Staging and preview
-// builds skip analytics so test traffic never reaches the production reports.
+// builds are noindexed, and skip analytics so test traffic never reaches the
+// production reports.
 const deployBranch = process.env.CF_PAGES_BRANCH;
-const analyticsEnabled = !deployBranch || deployBranch === 'main';
+const isProduction = !deployBranch || deployBranch === 'main';
 
 const siteName = 'Not a Fintech Company';
 const fullTitle = title === siteName ? title : `${title} · ${siteName}`;
@@ -95,7 +96,7 @@ const extraSchemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {(noindex || !isProduction) && <meta name="robots" content="noindex" />}
 
     {/* Preload critical Latin font subsets — cuts LCP by ~200-400ms on cold visits. */}
     <link rel="preload" href={ebGaramondLatin} as="font" type="font/woff2" crossorigin="anonymous" />
@@ -130,7 +131,7 @@ const extraSchemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     {/* Analytics — production builds only */}
-    {analyticsEnabled && (
+    {isProduction && (
       <Fragment>
         {/* Plausible (privacy-friendly, primary) */}
         <script is:inline async src="https://plausible.io/js/pa-W0Dq5s5xrg0nZbo6PsWi5.js"></script>

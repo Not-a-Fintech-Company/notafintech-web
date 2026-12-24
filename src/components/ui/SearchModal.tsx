@@ -70,7 +70,7 @@ export default function SearchModal() {
   useEffect(() => {
     if (!open) return;
     if (window.pagefind) return;
-    const pagefindUrl = '/pagefind/pagefind.js';
+    const pagefindUrl = '/_pagefind/pagefind.js';
     import(/* @vite-ignore */ pagefindUrl)
       .then((mod) => { window.pagefind = mod; setReady(true); })
       .catch(() => setFailed(true));

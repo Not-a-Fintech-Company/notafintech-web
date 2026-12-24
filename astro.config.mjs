@@ -46,6 +46,8 @@ if (allDates.length > 0) {
 export default defineConfig({
   site: SITE,
   output: 'static',
+  // Astro 7 defaults to 'jsx', which drops spaces between inline elements.
+  compressHTML: true,
   devToolbar: { enabled: false },
   integrations: [
     preact({ compat: false }),

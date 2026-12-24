@@ -1,11 +1,11 @@
 ---
 title: Credit Card Economics Model
-description: Build-your-own credit card unit economics — model revolve rate, APR, interchange, charge-offs, cost of funds, and rewards costs across credit and charge card products.
+description: A Google Sheets model for a credit card portfolio. Set spend, revolve rate, APR, losses, rewards and costs, and see monthly and yearly profit over six years.
 section: models
 template: model
 hideSidebar: true
 publishedAt: 2026-02-19
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 ---
 
 import GoogleEmbed from '../../../components/ui/GoogleEmbed.astro';
@@ -19,32 +19,37 @@ Make your own copy: [open in Google Sheets](https://docs.google.com/spreadsheets
 
 ## How to use it
 
-Credit card economics are deceptively layered. Revenue arrives from at least four streams — interchange, interest on revolving balances, late fees, and annual fees — while costs accumulate across funding, charge-offs, rewards, and servicing. A small move in revolve rate or net charge-off rate can flip a portfolio from profitable to underwater.
+Work in the Summary tab. Each assumption has a starting value, a yearly rate of change and a short note. The model turns them into six years of cardholders, spend, revenue, costs and profit, and the Details tab shows the same numbers month by month.
 
-Key inputs to set:
+The numbers in the sheet are placeholders, not benchmarks. Replace them with your own before you rely on the output.
 
-* **Average outstanding balance per active account** — the revolving balance you expect to carry
-* **Revolve rate** — % of accounts that carry a balance month-to-month vs. pay in full ("transactors"). Consumer portfolios typically run 30-50%
-* **APR** — your annual rate on revolving balances
-* **Net interchange rate** — interchange after subtracting the rewards funded out of interchange (1.5-2.5% net for general-purpose credit; lower for premium rewards cards)
-* **Annual gross charge-off rate** — expected losses as % of receivables (super-prime under 2%, prime 3-5%, subprime 8-15%)
-* **Cost of funds** — your debt facility rate
-* **Annual fee, late fee revenue, per-account servicing cost** — the other lines
+Start with these:
 
-The output stacks gross revenue, minus rewards, minus charge-offs, minus cost of funds, minus servicing, to land on net per-account profit. The breakeven section surfaces the revolve rate and charge-off rate at which a portfolio flips negative.
+* **Cardholders:** month-one signups, growth, activation rate and monthly churn
+* **Spend:** transactions per month and average transaction size
+* **Interchange and rewards,** each as a percentage of spend
+* **Share of cardholders revolving,** and the average interest rate they pay
+* **Charge-off rate:** a yearly rate, applied each month to revolving balances
+* **Cost of capital:** what you pay to fund balances
+* **Processor and issuing bank costs,** including monthly minimums
 
-## Modeling assumptions
+Revenue comes from interest, interchange, and annual, foreign exchange, balance transfer and late fees. The model subtracts funding, fraud, bad debt, servicing, rewards and marketing to reach net profit. It doesn't include general and administrative costs.
 
-* Per-account, annual figures. Doesn't model multi-year vintages or behavior changes over time
-* Charge-offs are treated as a constant annual rate. Real-world losses follow a vintage curve (heavier in months 6–24)
-* Rewards costs are modeled as a flat % of spend. Doesn't break out category multipliers (e.g., 5% on travel)
-* Promotional APR periods (0% intro offers) aren't modeled
-* For charge cards, set revolve rate to 0% — APR drops out; annual fee + interchange are the only revenue lines
+To see how sensitive your program is, change the revolving share or the charge-off rate and watch the net profit row.
+
+## What it leaves out
+
+* Promotional APR periods, such as 0% introductory offers
+* Rewards that vary by category. Rewards are one flat rate
+* Loss timing. Real charge-offs change as accounts age; this model spreads them evenly
+* Interest and funding costs in the customer lifetime value section. The sheet lists this as a to-do, so don't use that figure for cards that revolve
+* A finished charge card preset. The one in the Configurations tab is marked as a work in progress and sets the revolving share to 0%
 
 ## Related
 
-* [How to launch a card product](/guides/how-to-launch-a-card-product/) — the full playbook for taking a card from concept to live
-* An interactive single-account calculator is planned. It will take the inputs above and solve for the breakeven revolve rate, with sensitivity to charge-offs and cost of funds. The [Term Loan calculator](/tools/term-loan/) shows the format
-* [Bank Account Economics Model](/models/bank-account/) — for debit-led products
+* [How to launch a card product](/guides/how-to-launch-a-card-product/) covers the partners and decisions behind a card program
+* [Bank Account Economics Model](/models/bank-account/) is the version for debit products
 
-Also a big thank you to [Matthew Goldman](https://matthewgoldman.com) for providing the original foundational template for this model.
+Thank you to [Matthew Goldman](https://matthewgoldman.com) for the original template.
+
+An interactive calculator for a single account is planned. Until then, make a copy of the sheet and start with your own spend and revolving share.

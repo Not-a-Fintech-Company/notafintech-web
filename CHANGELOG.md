@@ -7,6 +7,10 @@
 - **Formatting**: tab-indented lists in the 14 steps guide rendered as code blocks; `:::note` showed as literal text on the BSA policy
 - **Unfinished text**: removed empty headings and "TBD" placeholders, and the "improving every week" claim in the hero
 - Typos across the five guides
+- **Model pages** rewritten to match the spreadsheets. The old copy described IRR, breakeven sections, a sensitivity grid and overdraft inputs that the sheets don't have. The term loan calculator page pointed to the same missing features
+
+### Changed
+- About page rewritten in plainer language
 
 ---
 

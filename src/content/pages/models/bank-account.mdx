@@ -1,6 +1,6 @@
 ---
 title: Bank Account Economics Model
-description: Build-your-own deposit account unit economics — model net interest income, debit interchange, monthly fees, and per-account servicing cost across checking and savings products.
+description: A Google Sheets model for debit and savings accounts. Set deposits, interchange, fees and costs, and see monthly and yearly profit over six years.
 section: models
 template: model
 hideSidebar: true
@@ -19,30 +19,33 @@ Make your own copy: [open in Google Sheets](https://docs.google.com/spreadsheets
 
 ## How to use it
 
-Deposit account economics come down to three numbers most pitch decks gloss over: the **yield earned on the deposit balance**, the **fee and interchange revenue per active month**, and the **fully-loaded servicing cost per account**. Get those three right and the rest is arithmetic — the eventual breakeven balance threshold is just a function of them.
+Work in the Summary tab. Each assumption has a starting value and a yearly rate of change, and the model turns them into six years of users, revenue, costs and profit. The Detail tab shows the same numbers month by month. The Configs tab has starting values for a debit card and a savings account that you can paste in.
 
-Key inputs to set:
+The numbers in the sheet are placeholders, not benchmarks. Replace them with your own quotes and data before you rely on the output.
 
-* **Average deposit balance per account** — what an average customer holds across the deposit products you offer
-* **Yield earned on deposits** — the rate at which you deploy customer balances (Fed funds rate for the simplest model; asset yield if you're using the deposits to fund lending)
-* **APY paid to customer** — what you pay back (0% for most checking; 4-5% for high-yield savings competing on rate)
-* **Debit transactions per active month and average ticket size** — drives interchange volume
-* **Net interchange rate** — capped at 21¢ + 0.05% per debit transaction, plus 1¢ for eligible issuers, for banks with over $10B in assets (Durbin Amendment). A federal appeals court ruled against this cap in October 2026; it stays in effect while the Fed seeks a rehearing. 1.0-1.5% for smaller banks
-* **Monthly account fee, overdraft fee revenue** — fee-based revenue (size overdraft revenue conservatively)
-* **Per-account servicing cost** — card issuance, fraud, customer support, compliance, hosting, allocated per account
+Start with these:
 
-The output rolls up to per-account annual net interest income, fee income, total revenue, fully-loaded cost, and net profit. A sensitivity grid at the bottom shows how net profit shifts across different deposit balance assumptions — useful for figuring out which customer segments are actually worth acquiring.
+* **Users:** new users in month one, monthly growth and monthly attrition
+* **Average deposit** and the yield you earn on it
+* **Transactions per month,** average transaction size and the share of accounts that are active
+* **Interchange rate:** a single percentage of spend
+* **Bank and processor costs:** account opening fees, monthly account fees and monthly minimums
+* **Blended CAC:** what you spend to acquire one user
 
-## Modeling assumptions
+Check your interchange rate against the size of your bank. Banks with over $10B in assets are capped at 21¢ + 0.05% per debit transaction, plus 1¢ for eligible issuers (the Durbin Amendment). A federal appeals court ruled against this cap in October 2026; it stays in effect while the Fed seeks a rehearing. Smaller banks are exempt.
 
-* Single-product simplification. Most neobanks bundle checking + savings + debit; this models one product at a time
-* Interchange revenue scales linearly with transaction count; doesn't model spend cyclicality or seasonality
-* Inactive accounts aren't separately modeled — assume the balance figure represents an active account
-* Overdraft fees are modeled as % of accounts × fees per occurrence; the CFPB rule that would have limited these fees at large banks was repealed in May 2025
-* No customer lifetime modeling — outputs are steady-state annual figures, not LTV
+The Summary tab also shows profit per user and payback in months (CAC divided by monthly revenue per user).
+
+## What it leaves out
+
+* Interest paid to customers. If you plan to pay it, enter your deposit yield net of what you pay out
+* Overdraft fees. There is one monthly fee input
+* PIN network, ACH, ATM and check deposit costs, which the sheet lists as to-dos. For now, blend them into your bank or processor costs
+* More than one product at a time. Checking and savings need separate copies
 
 ## Related
 
-* [Guide to starting a challenger bank](/guides/guide-to-starting-a-challenger-bank/) — processors, bank partners, and product features for a deposit-led product
-* An interactive single-account calculator is planned. It will take the inputs above and solve for the breakeven balance, the deposit level below which an account loses money. The [Term Loan calculator](/tools/term-loan/) shows the format
-* [Credit Card Economics Model](/models/credit-card/) — for credit-led products
+* [Guide to starting a challenger bank](/guides/guide-to-starting-a-challenger-bank/) covers processors, bank partners and product features
+* [Credit Card Economics Model](/models/credit-card/) is the version for credit products
+
+An interactive calculator for a single account is planned. Until then, make a copy of the sheet and start with your own deposit and interchange numbers.

@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   notify:
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2404
     timeout-minutes: 5
     env:
       INDEXNOW_KEY: 632bd8ad43764a609258eac08666fa83

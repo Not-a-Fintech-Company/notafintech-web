@@ -3,7 +3,7 @@
 @plugin "@tailwindcss/typography";
 
 /* Self-hosted fonts — Latin subset only.
- * @fontsource-variable/*/index.css ships @font-face declarations for Cyrillic,
+ * @fontsource-variable/<font>/index.css ships @font-face declarations for Cyrillic,
  * Greek, Vietnamese, and Latin subsets. unicode-range gating prevents browsers
  * from fetching unused woff2 files for English content, but the unused
  * @font-face text still costs CSS bundle bytes. Inlining only the Latin

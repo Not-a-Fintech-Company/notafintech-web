@@ -11,6 +11,7 @@
 
 ### Changed
 - About page rewritten in plainer language
+- BSA/AML/OFAC policy restored to Mark Kallal's full original text, with footnotes and drafting notes. The February 2026 migration had shortened it from about 5,700 to 3,100 words
 
 ---
 

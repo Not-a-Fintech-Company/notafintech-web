@@ -14,6 +14,14 @@ authors:
 >
 > Thank you to [Mark Kallal](https://www.linkedin.com/in/mkallal/) at [Maquette Advisors](https://www.maquetteadvisors.com/) for providing this sample document.
 
+| Title: | BSA/AML/OFAC Policy |
+| :---- | :---- |
+| **Scope:** | This Policy applies to all employees of COMPANY NAME |
+| **Policy Owner:** | PLACEHOLDER |
+| **Approved By:** | Board of Directors |
+| **Effective Date:** | PLACEHOLDER |
+| **Last Revision Date:** | PLACEHOLDER |
+
 ## Table of Contents
 
 1. [Overview and Purpose](#i-overview-and-purpose)
@@ -29,318 +37,346 @@ authors:
 
 ## I. Overview and Purpose
 
-This Bank Secrecy Act (BSA) / Anti-Money Laundering (AML) / Office of Foreign Assets Control (OFAC) Policy governs COMPANY NAME's program to combat money laundering, terrorist financing, fraud, and other improper conduct. The policy addresses requirements from the BSA, USA PATRIOT Act Title III, OFAC rules, FDIC regulations, and other relevant AML/Counter-Terrorist Financing (CTF) regulations.
+This Bank Secrecy Act (“**BSA”**) / Anti-Money Laundering (“**AML”**) / Office of Foreign Assets Control (“**OFAC**”) Policy (the “**BSA/AML/OFAC Policy**” or “**Policy**”) governs the COMPANY NAME (“**Company**”) program to combat money laundering, terrorist financing, fraud, and other improper conduct (collectively, “**financial crimes**”), and to comply with all sanctions program requirements.  This Policy addresses the requirements of the laws and regulations to develop and implement an appropriate and effective set of AML and Counter-Terrorist Financing (“**CTF**”) internal controls and procedures to comply with applicable laws, regulations, and guidelines, including the statutory provisions of the BSA, Title III of the USA PATRIOT Act (“**Patriot Act**”), rules and regulations issued by OFAC, regulatory requirements of the Federal Deposit Insurance Corporation (“**FDIC**”), and any other relevant AML and CTF related regulations established by regulatory agencies where Company conducts business.
 
 ## II. Policy Statement
 
-The company commits to protecting customer funds, sponsor bank integrity, employee welfare, and organizational reputation. The policy aims to detect, prevent, and remediate money laundering, financial crimes, and terrorist financing while maintaining BSA/AML legal compliance and mitigating financial crime risks.
+Company is committed to the fundamental goals of protecting its customers’ funds, the integrity of its sponsor Bank, its employees and its reputation. The purpose of this Policy is to communicate Company’s financial crimes compliance program, which is designed to detect, prevent, and remediate money laundering, financial crimes, terrorist financing, and other forms of illegal behavior.
 
-Questions about conflicts between this policy and other bank policies should be escalated to the Chief Compliance Officer (CCO).
+The objective of this Policy is to ensure that Company’s BSA/AML compliance program reflects sound practices and that Company maintains compliance with all BSA/AML legal requirements to appropriately mitigate the risks of financial crimes. Any question regarding a potential conflict between this Policy and other Bank policies and/or contractual agreements should be immediately escalated to the Chief Compliance Officer (“**CCO**”).
 
 ## III. Key Definitions
 
-**Account:** A formal relationship providing financial services, including deposit accounts, transaction accounts, credit accounts, or extensions of credit.
+> **Note:** The contents of this section are highly subjective and can be edited based upon client preference.
 
-**Bank:** A regulated financial institution with whom Company has service agreements.
+**Account**\
+Pursuant to the Customer Identification Program (“**CIP**”), an “account” is a formal relationship to provide or engage in services, dealings, or other financial transactions, and includes a deposit account, a transaction or asset account, a credit account, or other extension of credit.
 
-**Beneficial Owner:** Any entity owning 25% or more of a legal entity's equity interests, or a single individual with significant control/management responsibility (executive officer, senior manager, or equivalent).
+**Bank**\
+A regulated financial institution with whom Company has an agreement to provide or receive services in connection with Company’s service and product offerings.
 
-**Customer:** Any natural or legal person opening or maintaining an account, including individuals, corporations, partnerships, trusts, estates, joint stock companies, associations, syndicates, joint ventures, and Indian Tribes.
+**Beneficial Owner**\
+Any entity, who, directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, owns twenty-five (25) percent or more of the equity interests of a legal entity customer; and a single individual with significant responsibility to control, manage, or direct a legal entity customer, including: (i) an executive officer or senior manager (e.g., a Chief Executive Officer, Chief Financial Officer, Chief Operating Officer, Managing Member, General Partner, President, Vice President, or Treasurer); or (ii) any other individual who regularly performs similar functions. If a trust owns directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, twenty-five (25) percent or more of the equity interests of a legal entity customer, the beneficial owner for purposes of this Policy shall mean the trustee.
 
-**Money Laundering:** The process of concealing proceeds from illegal activities to appear legitimate, typically hiding true source, disguising disposition, eliminating audit trails, and evading taxes.
+**Customer**\
+Any natural or legal “person”, including, an individual, a corporation, a partnership, a trust or estate, a joint stock company, an association, a syndicate, joint venture, or other unincorporated organization or group, an Indian Tribe (as that term is defined in the Indian Gaming Regulatory Act), and all entities cognizable as legal persons who opens or maintains an account. A customer also includes an individual who opens a new account for another individual who lacks legal capacity (such as a minor), and an individual who opens a new account for an entity that is not a legal person (such as a civic club). A customer does not include a person who does not receive Company services, such as a person or entity whose application is denied.
 
-**OFAC:** Office of Foreign Assets Control administers economic/trade sanctions based on U.S. foreign policy and national security goals targeting foreign countries, regimes, terrorists, narcotics traffickers, and weapons proliferation threats.
+**Money Laundering**\
+The process by which the true origin and ownership of proceeds of illegal activities are concealed to make them appear legitimate. These transactions will typically conceal the true source of funds, disguise the ultimate disposition of the funds, eliminate any audit trail, appear as though the funds came from legitimate sources, and evade income taxes.
 
-**Specially Designated Nationals and Blocked Persons (SDNs):** Individuals and entities owned/controlled by or acting on behalf of targeted countries, plus designated terrorists and narcotics traffickers whose assets are blocked.
+**OFAC**\
+OFAC administers and enforces economic and trade sanctions based on U.S. foreign policy and national security goals applied to targeted foreign countries and regimes, terrorists, international narcotics traffickers, those engaged in activities related to the proliferation of weapons of mass destruction, and other threats to the national security, foreign policy or economy of the United States. OFAC acts under Presidential national emergency powers, as well as authority granted by specific legislation, to impose controls on transactions and freeze assets under U.S. jurisdiction. Many economic and trade sanctions are based on United Nations and other international mandates, are multilateral in scope, and involve close cooperation with allied governments.
 
-**Terrorist Financing:** The process funding terrorist operations using legitimate sources (donations, business profits, charities) and criminal sources (drug trafficking, weapons smuggling, fraud, kidnapping, extortion).
+**Specially Designated Nationals and Blocked Persons**\
+As part of its enforcement efforts, OFAC publishes a list of individuals and legal entities owned or controlled by, or acting for or on behalf of, targeted countries. It also lists individuals, groups, and entities, such as terrorists and narcotics traffickers designated under programs that are not country‐specific. Collectively, such individuals and companies are called "Specially Designated Nationals" (“**SDN**”). Their assets are blocked and U.S. persons are generally prohibited from engaging in financial transactions with counterparties.
 
-**Willful Blindness:** Deliberate avoidance of knowledge regarding suspicious transactions or money laundering, carrying both civil and criminal penalties under the BSA.
+**Terrorist Financing**\
+Terrorist financing is the process by which terrorists fund their operations in order to perform terrorist acts and to achieve their goals. It may involve funds raised from legitimate sources, such as personal donations and profits from businesses and charitable organizations, as well as from criminal sources, such as the drug trade, the smuggling of weapons and other goods, fraud, kidnapping and extortion.
+
+**Willful Blindness**\
+The action of a party to engage in “deliberate avoidance of knowledge of a fact or facts.” This includes situations wherein a party knows or has reason to suspect the source of funds in a transaction to be derived from illegal activities – or that the transaction is related to money laundering or other such illegal activity – yet continues to conduct the transaction. The BSA has established that willfully blind behavior may be punishable by both civil and criminal penalties. Similarly, failing to report potential money laundering or other such suspicious activity carries both civil and criminal liability.
 
 ## IV. Roles and Responsibilities
 
-**Policy Approver:** The Board of Directors approves this policy and substantive revisions annually, documented in Board minutes. The CCO approves non-substantive revisions.
+**Policy Approver**\
+Company is required to have a written BSA/AML and OFAC compliance program that is approved by Company’s Board of Directors (“**Board**”); approval is to take place at least annually, with Board approval noted in the Board minutes. The Board is responsible for approving the content of this Policy and any substantive material revisions, while approval of non-substantive revisions is the responsibility of the CCO.
 
-**Policy Sponsor:** The CCO reviews underlying policy rationale, substantive revisions, and policy retirement.
+**Policy Sponsor**\
+The CCO is responsible for reviewing the underlying rationale for this Policy, including substantive revisions and/or retirement of the Policy.
 
-**Policy Owner:** The CCO monitors and reports on policy compliance, with authority to delegate implementation and reporting responsibilities.
+**Policy Owner**\
+The Board has delegated to the CCO, responsibility for monitoring and reporting on compliance with this Policy. The CCO may delegate to others the authority to adopt, develop, and implement procedures and reporting to support this Policy.
 
-**All Employees:** Responsible for understanding and complying with applicable laws, completing required training, and promptly reporting suspected violations. Third-party service providers and vendors must likewise comply.
+**All Employees**\
+All Company employees are responsible for:  (i) understanding and complying with applicable laws and regulations and this Policy, (ii) completing required compliance training and (iii) promptly reporting actual or suspected violations of laws or other requirements. Third‐party service providers, vendors, and subcontractors are likewise responsible for compliance with requirements set forth in this Policy.
 
 ## V. Policy Requirements
 
-The BSA/AML and OFAC compliance program must be fully implemented with practices coinciding with written policies and procedures, commensurate with company risk profile.
+The BSA/AML and OFAC compliance program must be fully implemented and reasonably designed to meet the BSA and OFAC requirements; practices must coincide with Company’s written policies, procedures, and processes. The BSA/AML compliance program, commensurate with Company's risk profile, contains the following elements designed and implemented in accordance with the required BSA/AML compliance pillars.
 
 ### A. Risk Assessment Framework
 
-Compliance risk is identified as a principal operational risk, with AML/CTF compliance included in the broader compliance risk category. The assessment identifies inherent customer, geographic, product/service, and channel money laundering and terrorist financing risk, evaluating mitigating control effectiveness.
+> **Note:** Multiple ways to structure the framework.
 
-The CCO performs annual enterprise-wide money laundering and terrorist financing risk assessments. OFAC risk assessments occur concurrently as part of the BSA/AML process.
+Compliance risk is identified as one of the principal risks incorporated into Company’s operations, with anti-money laundering and terrorist financing compliance included in the broader Compliance risk category. The compliance risk assessment at Company is designed to identify inherent customer, geographic, product/service and channel money laundering and terrorist financing risk, and assess the effectiveness of mitigating controls to operate at a level of residual risk acceptable to Company. Through the ongoing process of AML/BSA and OFAC risk assessments, Company is able to appropriately allocate resources, enhance training initiatives/requirements, and improve process controls.
+
+At least annually, the CCO will perform an enterprise‐wide assessment of the money laundering and terrorist financing risk at Company. An OFAC risk assessment is performed concurrently as part of the BSA/AML risk assessment process at Company.
 
 ### B. Designated BSA Compliance Officer
 
-The company's Board designates the CCO to coordinate and monitor day-to-day compliance responsibilities.
+Company’s Board is required to designate one or more persons to coordinate and monitor day-to-day compliance. In this capacity, the CCO is designated to serve as the BSA Compliance Officer at Company
 
 ### C. Monitoring and Testing
 
-The company conducts risk-based compliance testing and monitoring commensurate with activities and risk profile, providing regular testing of policies, procedures, and processes.
+Company conducts risk‐based compliance testing and monitoring of the performance of its BSA/AML compliance program commensurate with its activities and risk profile and provides for regular testing of the BSA/AML policies, procedures, and processes at Company. The monitoring and testing performed, based on the level of risk identified, factors: periodic compliance risk assessments, results of ongoing monitoring and testing, third‐party reviews conducted, and any changes to BSA/AML related processes.
 
 #### Compliance Monitoring
 
-Ongoing monitoring ensures adherence to company policies and processes, enabling timely identification of BSA/AML and OFAC program deficiencies.
+Compliance monitoring of Company activities is performed to ensure ongoing compliance with Company policies and processes. Ongoing monitoring enables the CCO to identify potential deficiencies in Company’s compliance with the BSA/AML and OFAC program in a timely manner.
 
 #### Compliance Testing
 
-Periodic testing evaluates company adherence to established BSA/AML and OFAC policies, procedures, and processes. The scope and testing level depends on risk assessment results, monitoring outcomes, and management discussions. At minimum, CIP, OFAC screening, and SAR investigation/filing processes are tested annually.
+Compliance testing of Company activities is performed to periodically test and evaluate Company’s adherence to established BSA/AML and OFAC policies, procedures, and processes. The scope and level of transaction testing utilized in the compliance testing cycle is determined based on the results of the BSA/AML and OFAC risk assessment, compliance monitoring, and through discussions with executive management. Company will ensure that, at a minimum, processes related to the Company’s CIP, OFAC screening, and SAR investigation and filing will be tested at least annually.
 
 ### D. System of Internal Controls
 
-The Board and Executive Management create a compliance culture ensuring staff adherence to BSA/AML and OFAC policies. Internal controls — policies, procedures, and processes limiting/controlling risks — should be sophisticated commensurate with company size, structure, risks, and complexity.
+The Board of Directors and Executive Management at Company are required to create a culture of compliance to ensure staff adherence to BSA/AML and OFAC policies, procedures, and processes. Internal controls are the policies, procedures, and processes designed to limit and control risks and to achieve compliance with the BSA. The level of sophistication of Company’s internal controls should be commensurate with the size, structure, risks, and complexity of Company. Due to the limited number of products offered by Company, the risks and compliance requirements at Company are not unique to any particular line of business or department, and are therefore universally applied to ensure a comprehensive BSA/AML and OFAC compliance program.
 
 #### 1. Customer Identification Program (CIP)
 
-Under USA PATRIOT Act Section 326, the company implements a written CIP confirming customer identity at account opening. Section 326 requires:
+Under Section 326 of the USA PATRIOT Act, Company has implemented a written Customer Identification Program to confirm the identity of any customer opening an account with Company. Section 326 requires that, at a minimum, KYC/CIP supplementary procedures are implemented by Company in order to:
 
-- Verifying identity to extent reasonable and practicable
-- Maintaining records of verification information (name, address, identifying information)
-- Determining whether applicants appear on known/suspected terrorist lists
+* Verify the identity of any person seeking to open an account to the extent reasonable and practicable;
+* Maintain records of the information used to verify the person’s identity, including name, address, and other identifying information; and
+* Determine whether the person appears on any lists of known or suspected terrorists or terrorist organizations provided to Company by any government agency.
 
-The CIP governs customer identification requirements, identity verification methods, customer due diligence, and record retention. Applicants not providing required information or identification will not receive service or account establishment.
+This CIP policy governs Company’s requirements for identifying customers when opening accounts, utilizing appropriate methods to verify identification, performing customer due diligence, and retaining all required records.  If the applicant does not provide the information required or does not submit the required identification to establish its true identity, Company will not render the service or establish the account.
 
 ##### Customer Verification Requirements for Individuals
 
-Required customer identification information maintained on file includes:
+> **Note:** Many variables can be considered.
 
-- Full name (including prior names/aliases if known)
-- Date of birth
-- Address (or permanent foreign residence if applicable)
-- Identification number
-- Individual's country of origin/citizenship (if foreign)
+In compliance with CIP requirements, the information obtained[^1] and leveraged for customer identification and verification must contain the following – which Company shall maintain on file:
+
+* Full Name, including prior names or aliases if known;
+* Date of birth;
+* Address[^2] (or permanent residence (foreign address) if the individual is foreign);
+* Identification number[^3]; and
+* Individual’s country of origin/citizenship (if the individual is foreign).
 
 ##### Customer Verification Requirements for Existing Customers
 
-For existing customers opening new accounts, the company verifies current file information is accurate and updates as required.
+For existing customers opening a new account, Company will ensure the current information on file is verified by the customer or applicant during the application process and updated if required.
 
 ##### Taxpayer Identification Requirement
 
-U.S. person account relationships require SSN/TIN or EIN information before establishment. Applicants without SSN/TIN must provide evidence of Tax ID application. The company does not open accounts for individuals lacking SSN/TIN.
+An account relationship with a U.S. person, as defined in Section 326 of the USA PATRIOT Act, will not be established until the required SSN/TIN or EIN information is obtained and registered. If an applicant does not have a SSN/TIN, they must provide evidence of application for a Tax ID. Accounts are not opened by Company for individuals lacking an SSN/TIN.
 
 ##### Acceptable Methods of Customer Identification
 
-**Documentary Methods of Verification:** Primary identification must evidence nationality/residence and bear photographs or similar safeguards (e.g., driver's license, passport). For entities (corporations, partnerships, trusts), documentation showing legal existence is required (certified articles of incorporation, government-issued business license, partnership agreement, trust instrument).
+To meet regulatory requirements and expectations for confirming the identification of parties with whom Company will provide products and services to, the following methods exist:
 
-**Non-Documentary Methods of Verification:** Methods include customer contact, independent identity verification through consumer reporting agencies or public databases, checking references with other financial institutions, and obtaining financial statements. Electronic credentials must comply with FFIEC "Authentication in an Electronic Banking Environment" guidance.
+###### Documentary Methods of Verification
 
-**Combination of Documentary and Non-Documentary Methods:** Staff may use both methods when unable to verify identity through standard methods, including legitimate cases where customary identification cannot be presented. Staff must document in the customer profile why standard CIP requirements weren't followed and what alternative verification steps were taken, requiring CCO or designee exception approval.
+Primary identification must evidence a customer’s nationality or residence and bear a photograph or similar safeguard. Examples include a driver’s license or passport. However, other forms of identification may be used if they enable Company to form a reasonable belief that it knows the true identity of the customer. For a “person” other than an individual (such as a corporation, partnership, or trust), Company is to obtain documents showing the legal existence of the entity, such as certified articles of incorporation, an unexpired government-issued business license, a partnership agreement, or a trust instrument.
+
+###### Non-Documentary Methods of Verification
+
+Non-documentary methods may include contacting a customer; independently verifying the customer’s identity through the comparison of information provided by the customer with information obtained from a consumer reporting agency, public database, or other source; checking references with other financial institutions; and obtaining a financial statement. If electronic credentials are utilized, they must be in accordance with the FFIEC’s Guidance “Authentication in an Electronic Banking Environment[^4].”
+
+###### Acceptable Verification through the Combination of both Documentary and Non-documentary Methods
+
+Company’s staff may be required to leverage a combination of documentary and non-documentary methods of verification, however this method applies only when Company cannot verify the customer’s true identity using other methods, including customers who are legitimately unable to present customary forms of identification. Under such circumstances, staff are required to properly document in the customer profile why standard CIP requirements were not followed, as well as to document what steps were taken instead to otherwise verify identity. This must also include the accompanying exception approval from the CCO or their designee.
 
 ##### CIP Customer Notice
 
-Prior to account opening, applicants receive notice that identity-verifying information will be requested through account applications, website postings, or oral notification for phone applications. For joint accounts, notice to one owner for delivery to others is permitted. The sample notice in the CIP rule ([31 CFR 1020.220](https://www.law.cornell.edu/cfr/text/31/1020.220)) reads:
+Prior to opening an account, the applicant will be provided adequate notice that information verifying the customer’s identity will be requested. These notices will either be printed directly on account applications, posted in a conspicuous location on Company or an affiliate’s website, or provided orally for phone applications. For joint accounts, providing notice to one owner for delivery to the other owners is permitted. The regulation provides the following sample language[^5] that will be used:
 
-> Important Information About Procedures for Opening a New Account
+> IMPORTANT INFORMATION ABOUT PROCEDURES FOR OPENING A NEW ACCOUNT
 >
 > To help the government fight the funding of terrorism and money laundering activities, Federal law requires all financial institutions to obtain, verify, and record information that identifies each person who opens an account.
 >
-> What this means for you: When you open an account, we will ask for your name, address, date of birth, and other information that will allow us to identify you. We may also ask to see your driver's license or other identifying documents.
+> What this means for you: When you open an account, we will ask for your name, address, date of birth, and other information that will allow us to identify you. We may also ask to see your driver’s license or other identifying documents.
 
 ##### CIP Third-Party Reliance
 
-The CIP rule permits using third parties (agents, service providers) to perform account application services on the company's behalf, including identity verification and record maintenance. Third parties are legally obligated to adhere to CIP requirements.
+The CIP rule does not alter Company’s authority to use a third party, such as an agent or service provider, to perform services on its behalf. Company may arrange for a third party, acting as its agent in connection with an account application, to verify the identity of an applicant. Company may also arrange for a third party to maintain its records. In the event Company elects to utilize third parties to perform any or all aspects of its customer verification processes, any applicable third parties are legally obligated to adhere to CIP requirements.
 
 #### 2. Customer Due Diligence (CDD)
 
-The CDD program — a policy cornerstone — applies to all customers. Understanding customer business/professional activities, income sources, wealth/assets, and fund sources is paramount. Comprehending how company products/services fit customer objectives develops an accurate customer risk profile.
+A cornerstone of this Policy is Company’s Customer Due Diligence (“**CDD**”) program. The CDD program applies to all customers. Company recognizes that it is of paramount importance to know the customer’s business or professional activities, sources of the customer’s income, wealth or assets, and the particular source of the funds that are the subject of transactions at Company. It is also essential to understand how Company’s products and services fit into the customer’s stated objectives in order for Company to develop a customer risk profile.
 
-A customer risk profile encompasses information gathered at account opening forming a baseline for assessing customer activity regarding suspicious activity reporting. The profile may include account type, service/product type, and risk ratings or customer categories (not required).
+A customer risk profile refers to the information gathered about a customer at account opening used to develop a baseline against which the customer activity is assessed for suspicious activity reporting.  This may include self-evident information such as the type of customer or type of account, service or product.  The profile may, but is not required to, include a system of risk ratings or categories of customers.
 
-Risk profiles consider:
+The risk profile of the customer considers the following attributes:
 
-- Account purpose (consumer transaction accounts)
-- Actual/anticipated account activity
-- Customer business/occupation nature relative to high-risk identifications
-- Customer location
-- Product and service types used
+* Purpose of the account (all are consumer transaction accounts)
+* Actual or anticipated activity in the account
+* Nature of the customer’s business/occupation, relative to those identified as “high risk”
+* Customer’s location
+* Types of products and services used by the customer
 
-CDD includes ongoing monitoring identifying and reporting suspicious transactions and, on a risk basis, maintaining/updating customer information.
+In addition, CDD includes conducting ongoing monitoring to identify and report suspicious transactions and, on a risk basis, to maintain and update customer information.
 
 #### 3. Beneficial Ownership
 
-FinCEN established beneficial ownership identification rules via 31 C.F.R. § 1010.230 and 1020.210(b)(5), effective May 11, 2018. Banks, credit unions, securities brokers/dealers, mutual funds, futures commission merchants, and introducing brokers must enhance due diligence when opening legal entity customer accounts (Corporations, Partnerships, Non-Profits, Sole Proprietorships, Trusts, etc.) by obtaining and maintaining beneficial ownership identification information.
+The Financial Crimes Enforcement Network (“**FinCEN**”) has established beneficial ownership identification rules via appendix to 31 C.F.R. § 1010.230 and 1020.210(b)(5) effective May 11, 2018. The law requires that banks, credit unions, securities broker/dealers, mutual funds, futures commission merchants; and introducing brokers in commodities enhance their due diligence practices when opening new accounts for legal entity customers (Corporations, Partnerships, Non-Profits, Sole Proprietorships, Trusts, etc.) by obtaining and maintaining information identifying the beneficial owners of legal entity customers.
 
 #### 4. Adverse Media
 
-The CCO recommends existing customer account closure where permitted when convicted of:
+> **Note:** Many variables to consider.
 
-- Money Laundering or Bank Secrecy Act Violations
-- Terrorism and/or Terrorist Financing
-- Drug Trafficking
-- Human Trafficking and/or Human Smuggling
-- Bank, Mail, Securities, Check, or Wire Fraud
-- Identity Theft
-- Forgery
-- Embezzlement
-- Tax Evasion
-- Bank Robbery
-- Grand Larceny
-- Political Corruption or Bribery (U.S. or foreign law)
-- Organized Crime
+In accordance with this Policy, Company’s CCO maintains the responsibility to recommend certain existing customers for account closure where permitted by law, including existing customers who have been convicted of the following crimes, when Company becomes aware of such information:
+
+* Money Laundering or Bank Secrecy Act Violations;
+* Terrorism and/or Terrorist Financing;
+* Drug Trafficking;
+* Human Trafficking and/or Human Smuggling;
+* Bank, Mail, Securities, Check, or Wire Fraud;
+* Identity Theft;
+* Forgery;
+* Embezzlement;
+* Tax Evasion;
+* Bank Robbery;
+* Grand Larceny;
+* Political Corruption or Bribery under U.S. or foreign law; or
+* Organized Crime.
 
 #### 5. Prohibited Customers
 
-The company prohibits relationships outside risk tolerance, including:
+> **Note:** Many variables to consider.
 
-- SDNs or parties on OFAC Consolidated Sanctions Lists
-- Individuals whose identities cannot be verified during customer verification
+Company prohibits relationships with individual customers that are outside of Company’s risk tolerance. Specific examples of such individuals include, but are not limited to, the following:
+
+* SDNs or other parties listed on the OFAC Consolidated Sanctions List; and
+* Individuals whose identities cannot be verified during the customer verification process.
 
 #### 6. Suspicious Activity Reporting (SAR)
 
-Financial institutions must monitor suspicious activity and file SARs reporting known/suspected federal law violations or suspicious transactions related to criminal activity, money laundering, and terrorist financing.
+> **Note:** Requirements can change depending on whether the institution itself is responsible for filing SARs or if a partner bank bears responsibility.
 
-Potentially suspicious activity meeting these criteria is referred to the company's partner Bank:
+Financial institutions must monitor for suspicious activity and file Suspicious Activity Reports ("**SARs**"). The purpose of the SAR is to report known or suspected violations of federal law, or known or suspicious transactions related to criminal activity, including money laundering and terrorist financing. Potentially suspicious activity will be referred to Company’s partner Bank for potential SAR filing, should Company become aware of any of the following criteria:
 
-- Transactions appearing to involve illegal-activity-derived funds or designed to hide/disguise such funds/assets, hiding ownership, nature, source, location, or control to violate/evade law or avoid federal transaction reporting
-- Transactions designed to evade BSA regulations
-- Transactions lacking business/apparent lawful purpose or inconsistent with expected customer behavior, with no reasonable explanation after examining available facts, background, and transaction purpose
+* The transaction appears to involve funds derived from illegal activities or is intended or conducted in order to hide or disguise funds or assets derived from illegal activities (including, without limitation, the ownership, nature, source, location, or control of such funds or assets) as part of a plan to violate or evade any law or regulation or to avoid any transaction reporting requirement under Federal law;
+* The transaction is designed to evade any regulations promulgated under the BSA;
+* The transaction has no business or apparent lawful purpose or is not the sort in which the particular customer would normally be expected to engage, and the institution knows of no reasonable explanation for the transaction after examining the available facts, including the background and possible purpose of the transaction.
 
-The partner Bank files SARs on transactions meeting certain thresholds. Company refers suspicious activity to its partner Bank when involving:
+Company’s partner Bank is responsible for filing SARs on transactions that meet certain thresholds. As a result, if Company becomes aware of suspicious activity that meets any of the criteria defined above, Company will refer the activity to its partner Bank if the transaction(s) involve:
 
-- Insider abuse in any amount
-- Aggregating $5,000+ with identifiable suspects
-- Aggregating $25,000+ regardless of suspect identification
+* Insider abuse in any amount; or
+* Aggregate to \$5,000 or more when a suspect can be identified; or
+* Aggregate to \$25,000 or more regardless of a potential suspect.
 
-SARs are highly confidential with safeguards preventing disclosure to anyone except the partner Bank and FinCEN.
+SARs are highly confidential and Company has implemented safeguards to prevent alerting the named subject by disclosing the existence of a SAR to anyone other than the partner Bank and FinCEN.
 
 #### 7. Methods of Transaction Monitoring
 
-Financial institutions must implement systems identifying suspicious activity. Based on implemented methods, the company immediately escalates identified suspicious activity to its partner Bank for SAR filing. Monitoring levels are dictated by risk assessment with emphasis on product, customer, and geographic risk.
+> **Note:** Discretion as to how monitoring is conducted.
 
-**Automated Methods:** The company identifies appropriate "red flags" and develops transaction monitoring surveillance scenarios identifying unusual activity using risk-based approaches reflecting risk profiles, products, services, customer base, geographic factors, and transaction purposes. Automated methodology is consistent with regulatory guidance for model risk management.
+Financial institutions must implement system(s) and processes that identify suspicious activity. Based on implemented methods, Company is required to immediately escalate all identified potentially suspicious activity to its partner Bank for SAR filing. The level of suspicious activity monitoring is dictated by Company’s risk assessment, with emphasis on product risk, customer risk, and geographic risk.
 
-**Manual Methods:** The company uses manual transaction monitoring methods as needed, including transaction report review based on due diligence reviews, adverse information, and employee referrals.
+##### Automated Methods
+
+Company will identify appropriate “red flags” and develop transaction monitoring surveillance and detection scenarios that seek to identify unusual activity using a risk-based approach according to the risk profile, products, services, customer base, geographic factors, and purpose of the transaction. Automated transaction monitoring methodology shall be consistent with regulatory guidance for model risk management.
+
+##### Manual Methods
+
+Company shall, as needed, utilize manual transaction monitoring methods, such as review of transaction reports or based on the results of due diligence reviews, adverse information, and employee referrals.
 
 #### 8. Sanctions and Watchlist Screening
 
-The company commits to full OFAC sanctions program compliance and other applicable economic sanctions programs. Reasonable procedures determine whether applicants/existing customers appear on known/suspected terrorist lists provided by government agencies.
+> **Note:** Discretion as to how screening is conducted.
 
-The company ensures no unauthorized business or relationships with persons on sanctions lists maintained by government agencies administering applicable sanctions programs or in jurisdictions targeted by comprehensive sanctions programs. Regular screening of applicants, customers, and beneficial owners occurs against OFAC's SDN List and other applicable sanctions lists.
+Company is committed to full compliance with the sanctions programs administered by OFAC, and other economic sanctions programs which may apply. Company shall establish reasonable procedures to determine whether an applicant or an existing customer appears on any list of known or suspected terrorists or terrorist organizations provided by any government agency as required by the regulatory statute.
 
-If a true "hit" on Sanctions Lists is identified, the CCO (or designee) thoroughly reviews the account, determining appropriate escalation steps to the partner Bank for FinCEN and OFAC reporting.
+Company must ensure that it does not engage in unauthorized business, or maintain unauthorized relationships, with persons that appear on a sanctions list maintained by a government agency that administers an applicable sanctions program, or that are in a jurisdiction targeted by a comprehensive sanctions program. Accordingly, Company conducts regular screening of applicants, customers and beneficial owners against OFAC's SDN List, and other applicable sanctions lists (collectively, "**Sanctions Lists**"). Any updates to the Sanctions Lists are incorporated into the screening process in a timely manner.
+
+In all cases, if Company identifies a true “hit” on any actions Sanctions Lists, the CCO (or designee) will thoroughly review the account to determine appropriate steps, including escalation to its partner Bank for FinCEN and OFAC reporting.
 
 #### 9. Information Sharing/Information Requests
 
 ##### Law Enforcement Inquiries and Requests
 
-The company responds to Section 314(a) requests, law enforcement inquiries, grand jury subpoenas, and National Security Letters (NSLs).
+Company is responsible for responding to Section 314(a) requests, law enforcement inquiries, grand jury subpoenas and National Security Letters (“**NSLs**”).
 
-Section 314(a) of the USA PATRIOT Act requires financial institutions comply with FinCEN requests regarding individuals suspected of terrorism or money laundering. Upon receiving Section 314(a) requests, the company searches for accounts maintained by named subjects during preceding 12 months or transactions involving named subjects conducted within previous 6 months. Positive matches are reported to FinCEN within 14 days. When law enforcement request subjects are identified, transactional activity is reviewed identifying common relationships/suspicious activity. Any unusual/suspicious activity identified requires SAR filing referral to the company's partner Bank(s). SARs based on law enforcement inquiries may not refer to the request itself but rather to supporting facts and activities.
+Section 314(a) of the USA PATRIOT Act requires that financial institutions comply with requests for information from FinCEN regarding certain individuals suspected of terrorism or money laundering (“subjects of interest”). Upon receiving a Section 314(a) information request, Company must search for any accounts maintained by the named subject during the preceding twelve (12) months or any transactions involving the named subject conducted within the previous six (6) months. Positive matches must be reported to FinCEN within fourteen (14) days. When Company identifies subjects of law enforcement requests, the transactional activity in the account is reviewed to identify common relationships and/or suspicious activity. Any unusual and or suspicious activity identified as a result of a 314(a) search requires a SAR filing referral to Company’s partner Bank(s). If a SAR is required based on a law enforcement inquiry, the SAR may not in any way refer to the request itself but rather to the facts and activities that support the suspicious activity. 314(a) Information Requests and the 314(a) subject list are highly confidential, and financial institutions are prohibited from disclosing the fact that FinCEN has requested or obtained information to the account holder.
 
-314(a) Information Requests and subject lists are highly confidential; financial institutions cannot disclose FinCEN information requests to account holders.
-
-Certain law enforcement requests are highly confidential and processed/maintained by the company's CCO only, with limited-access electronic file maintenance.
+Certain law enforcement requests are highly confidential documents. As such, these inquiries, other than 314(a) requests, will be processed and maintained only by Company’s CCO. The information will be maintained in an electronic file with limited access.
 
 ##### Point of Contact
 
-The company designates a point of contact for Section 314(a) information sharing and does not participate in 314(b) information sharing.
+Company will designate a point of contact for Section 314(a) information sharing.  Company does not participate in 314(b) information sharing.
 
 ### E. Testing (Audit)
 
-The company conducts independent BSA/AML obligation compliance testing every 12-18 months, commensurate with risk profile, size, complexity, activity scope, control function quality, geographic diversity, and technology use. Independent testing uses outside auditors, consultants, or other qualified independent parties not involved in tested functions. No outside auditors performing independent testing participate in other BSA/AML or OFAC functions presenting conflicts or independence lacks. Independent audit findings are reported directly to the Board and company executive management.
+Company shall conduct independent testing of compliance with its BSA/AML obligations every twelve (12) to eighteen (18) months, commensurate with Company’s BSA/AML and OFAC risk profile, size, complexity, scope of activities, quality of control functions, geographic diversity, and use of technology. The independent testing shall be conducted using outside auditors, consultants, or other qualified independent parties (e.g., qualified employees who are not involved in the function being tested). No outside auditors or consultants performing independent testing shall be involved in other BSA/AML or OFAC functions such as training or developing policies and procedures that may present a conflict or lack of independence. Independent audit findings are reported directly to the Board and Company executive management.
 
-The scope includes:
+The scope of the independent testing includes an evaluation of the quality of risk management within all of Company’s operations, including oversight of third‐party service providers. The engagement also includes:
 
-- Overall BSA/AML compliance program adequacy/effectiveness evaluation, including policies, procedures, and processes
-- Company risk assessment reasonableness review given risk profile — customers, products, services, channels, geographies
-- Risk-based transaction testing verifying BSA recordkeeping/reporting requirement adherence
-- Management efforts to resolve violations/deficiencies in previous audits and regulatory examinations, including outstanding supervisory action progress
-- Staff training adequacy, accuracy, and completeness review
-- Suspicious activity monitoring reports and KYC systems (manual, automated, or combined) review to extent executed by company
-- Overall suspicious activity identification and reporting process assessment, including when/where to refer observed activity to partner Bank
-- Overall OFAC match identification and escalation process assessment to partner Bank
-- Management information integrity and accuracy assessment used in BSA/AML compliance programs
+* An evaluation of the overall adequacy and effectiveness of the BSA/AML compliance program, including policies, procedures, and processes;
+* A review of Company’s risk assessments for reasonableness given Company’s risk profile – customers products, services, customers, channels, and geographies – which are noted to be limited due to the limited nature of products/services offered and of customers/entities/geographic locations currently served;
+* Risk‐based transaction testing to verify Company’s adherence to BSA recordkeeping and reporting requirements;
+* An evaluation of management’s efforts to resolve violations and deficiencies noted in previous audits and regulatory examinations, including progress in addressing outstanding supervisory actions, if any;
+* A review of staff training for adequacy, accuracy, and completeness;
+* A review of the suspicious activity monitoring reports and KYC systems (manual, automated, or a combination) used for BSA/AML compliance, to the extent these processes are executed by Company;
+* An assessment of the overall process for identifying and reporting suspicious activity, including when and where the process is to refer any observed suspicious activity to Company’s partner Bank;
+* An assessment of the overall process for identifying and escalating OFAC matches to Company’s partner Bank; and
+* An assessment of the integrity and accuracy of management information used in the BSA/AML compliance program.
 
 ### F. Training
 
-The CCO determines compliance training needs for all employees commensurate with job levels/responsibilities. All employees receive appropriate training at least annually. BSA, AML, and OFAC training is included in mandatory new-hire training, completed within 30 days of employment start.
+> **Note:** Discretion as to how training is conducted.
 
-The training schedule is annually reviewed and approved by the CCO, who ensures all applicable personnel (Board, employees, contractors) receive required BSA, AML, and OFAC training and documentation. Training/testing materials, training session dates, and attendance records are maintained. Periodic reporting of training progress, update initiatives, and training issues occurs to the company's Board.
+Company’s CCO will determine the compliance training needs for all employees commensurate with job levels and responsibilities. All employees will receive the appropriate training at least annually. BSA, AML, and OFAC training will be included in Company’s mandatory new-hire training, to be completed within thirty (30) days of the start date of employment.
 
-The company may rely on third parties approved by its partner Bank for certain BSA/AML functions involving customers, including CIP, CDD, and OFAC screening.
+The training schedule is reviewed and approved by the CCO each year. They, or their designee, will ensure all applicable personnel (including the Board, employees, and contractors) have received the required training on BSA, AML, and OFAC requirements and responsibilities and have been documented. All training and testing materials, dates of training sessions, and attendance records are maintained for each training session. Periodic reporting of training progress, updates to any training initiatives, and any training issues are made to Company’s Board.
 
 ## VI. Use of Third Parties
 
-The company may engage third-party service providers and vendors to assist with BSA/AML and OFAC compliance functions. All third parties must comply with applicable laws, regulations, and company policies.
+Company may place reliance on additional third-parties approved by its partner Bank to perform certain BSA/AML functions relating to customers, including CIP, CDD, and OFAC screening.
 
 ## VII. Penalties for Non-Compliance
 
-Money laundering and terrorist financing penalties are severe, among the highest criminal/civil penalties of any banking laws/regulations. BSA/AML regulation non-compliance may subject the company to federal regulatory agency supervisory action and civil/criminal prosecution. Violations include unauthorized SAR filing disclosures.
+Penalties for money laundering and terrorist financing can be severe, and are among the highest criminal and civil penalties of any banking laws or regulations. Failure to comply with BSA/AML regulations and requirements may subject Company to supervisory action by federal regulatory agencies, as well as civil and criminal prosecution. Violations include the unauthorized disclosure of a SAR filing. The penalties include large monetary fines, forfeiture of property, and even imprisonment.
 
-Penalties include large monetary fines, property forfeiture, and imprisonment.
-
-As employment conditions, company employees must adhere to applicable laws/regulations including BSA/AML mandates. Employees must promptly report concerns or possible law, rule, regulation breaches, and applicable sanctions-related policies/procedures including this policy.
+As a condition of employment, Company employees are required to adhere to applicable laws and regulations including BSA/AML compliance mandates. Employees are required to promptly report any concerns or possible breaches of laws, rules, regulations and/or applicable sanctions-related policies and procedures, including this Policy.
 
 ## VIII. Reporting
 
-On an annual basis or more frequently as circumstances dictate, the CCO presents reports to the Board including:
-
-- Ongoing compliance initiatives insights
-- Noted deficiencies/corrective actions
-- SAR filings/referrals relating to financial crimes compliance
-- Key risk indicators (KRIs) and key performance indicators (KPIs) enabling informed BSA, AML, and Sanctions decisions
+On an annual basis or more frequently as circumstances dictate, the CCO will present a report to the Board. This report will include insight into ongoing compliance initiatives, any deficiencies/corrective action noted, SAR filings/referrals relating to financial crimes compliance, and other key risk indicators (“**KRIs**”) and key performance indicators (“**KPIs**”) to enable informed decisions for BSA, AML, and Sanctions related matters.
 
 ## IX. Record Retention and Recordkeeping
 
 ### CIP Records
 
-The BSA and USA PATRIOT Act Section 326 require institutions create/obtain and preserve customer information and transaction records for potential regulatory, law enforcement, and government agency examination.
+The BSA as well as Section 326 of the USA PATRIOT Act require institutions to create or obtain and then preserve certain records relating to customer information and transactions for potential examination by regulators, law enforcement and other government agencies. To comply with these established recordkeeping requirements, Company’s CIP requires that identifying information (name, date of birth, address, and tax identification number) obtained at the time of account opening shall be retained in accordance with regulatory requirements.
 
-The CIP requires identifying information obtained at account opening (name, date of birth, address, tax identification number) be retained per regulatory requirements.
+Company has established procedures for maintaining records of the identifying information, which require that the following data be retained according to Company’s Record Retention Policy after the record is created:
 
-Company procedures require the following data retention according to the Record Retention Policy after creation:
+* Customer identifying information, including name, address, DOB, and TIN/SSN;
+* A description of the type of any document reviewed for verification (Driver’s license, Passport, etc.);
+  * The identification number on the document;
+  * Place of issuance;
+  * Date issued, if any;
+  * Expiration date, if any;
+* A description of any non-documentary methods used and results; and
+* A description of how any substantial discrepancies were resolved.
 
-- Customer identifying information (name, address, DOB, TIN/SSN)
-- Description of document type reviewed for verification (Driver's license, Passport, etc.)
-- Identification number on document
-- Place of issuance
-- Issuance date, if any
-- Expiration date, if any
-- Description of non-documentary methods used and results
-- Description of how substantial discrepancies were resolved
+For any extension of credit in excess of \$10,000 (not secured by real property), the following shall be obtained, recorded, and kept on file for a minimum of five (5) years after the account is closed:
 
-For credit extensions exceeding $10,000 (not secured by real property), the following shall be obtained, recorded, and kept on file for minimum five (5) years post-account closure:
+* Name of borrower;
+* Address of borrower;
+* Amount of credit extended;
+* Nature or purpose of loan; and
+* Date of loan.
 
-- Borrower name
-- Borrower address
-- Extended credit amount
-- Loan nature/purpose
-- Loan date
-
-All applicable records (electronic and physical) are retained for compliance with company record retention policy requirements. Generally, all records are retained at least five years.
+Company will retain all applicable records (both electronic and physical) for the time period necessary to comply with requirements outlined in Company’s record retention policy. In general, all records will be retained for at least five years.
 
 ### Funds Transfers
 
-Funds transfer recordkeeping requirements stipulate each bank involved in funds transfers greater than $3,000 must collect/retain certain information. Required information depends on the bank's funds transfer role (originator's bank, intermediary bank, or beneficiary's bank) and whether originators/beneficiaries are established customers and whether payment orders are made in-person or otherwise.
+Funds transfer recordkeeping requirements stipulate that each bank involved in funds transfers must collect and retain certain information in connection with funds transfers greater than \$3,000. The information required to be collected and retained depends on the bank’s role in the particular funds transfer (originator’s bank, intermediary bank, or beneficiary’s bank).  The requirements may also vary depending on whether an originator or beneficiary is an established customer of a bank and whether a payment order is made in person or otherwise.
 
-The company maintains internal ledgers documenting funds transfer information (in/out of company accounts) and retains information indefinitely.
+Company maintains its own internal ledger that documents information related to funds transfers in and out of Company accounts. Company retains the information on these transfers indefinitely.
 
 ### Suspicious Activity Reporting Referrals
 
-All SAR filing potential referral records to the partner Bank are maintained for at least five (5) years.
+All records pertaining to referrals made to the partner Bank for potential SAR filings will be maintained for at least five (5) years.
 
 ### Sanctions List Escalation Referrals
 
-All records pertaining to partner Bank referrals regarding "true hits" identified in sanctions list screening (including OFAC) are maintained for at least five (5) years.
+All records pertaining to referrals made to the partner Bank regarding “true hits” identified in sanctions list screening (including OFAC) will be maintained for at least five (5) years.
 
 ### 314(a) Requests
 
-All records pertaining to law enforcement requests under USA PATRIOT Act Section 314(a) are maintained for at least five (5) years.
+All records pertaining to law enforcement requests made under Section 314(a) of the USA PATRIOT Act will be maintained for at least five (5) years.
 
 ## X. Policy History
 
-| Date of Action | Responsible Party | Description of Policy Action |
-|---|---|---|
-| PLACEHOLDER | PLACEHOLDER | Version 1.0 |
+The history of this document is outlined in the table below.
 
----
+| Date of Action | Responsible Party | Description of Policy Action |
+| :---- | :---- | :---- |
+| PLACEHOLDER | PLACEHOLDER | Version 1.0 |
 
 ## Related
 
@@ -350,3 +386,13 @@ This template was contributed as part of our [compliance documents](/docs/) sect
 * [How to select a bank partner](/guides/how-to-select-a-bank-partner/) — sponsor banks evaluate BSA/AML program maturity during diligence
 * [14 steps to closing a bank partner](/guides/n-steps-to-closing-a-bank-partner/) — what bank partners look for, and what compliance documentation they expect
 * [Guide to starting a challenger bank](/guides/guide-to-starting-a-challenger-bank/) — broader product-compliance considerations for deposit-led businesses
+
+[^1]:  Company may obtain identifying information from a third-party source before extending credit.
+
+[^2]:  For an individual: a residential or business street address, or if the individual does not have such an address, an Army Post Office (APO) or Fleet Post Office (FPO) box number, the residential or business street address of next of kin or of another contact individual, or a description of the customer’s physical location. For a “person” other than an individual (such as a corporation, partnership, or trust): a principal place of business, local office, or other physical location.
+
+[^3]:  An identification number for a U.S. person is a taxpayer identification number (TIN) (or evidence of an application for one), and an identification number for a non-U.S. person is one or more of the following: a TIN; a passport number and country of issuance; an alien identification card number; or a number and country of issuance of any other unexpired government-issued document evidencing nationality or residence and bearing a photograph or similar safeguard. TIN is defined by section 6109 of the Internal Revenue Code of 1986 (26 USC 6109) and the IRS regulations implementing that section (e.g., Social Security number (SSN), individual taxpayer identification number (ITIN), or employer identification number).
+
+[^4]:  [https://www.ffiec.gov/pdf/authentication_guidance.pdf](https://www.ffiec.gov/pdf/authentication_guidance.pdf)
+
+[^5]:  [https://www.ecfr.gov/cgi-bin/text-idx?node=se31..1020_1220](https://www.ecfr.gov/cgi-bin/text-idx?node=se31..1020_1220)

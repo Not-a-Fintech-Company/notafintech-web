@@ -64,7 +64,7 @@ export default defineConfig({
     plugins: [tailwindcss()],
     build: {
       rollupOptions: {
-        external: ['/pagefind/pagefind.js'],
+        external: ['/_pagefind/pagefind.js'],
       },
     },
   },

@@ -18,7 +18,7 @@ npm run build        # Build for production (output to dist/) with Pagefind inde
 npm run preview      # Preview the production build locally
 ```
 
-The `npm run build` command chains `astro build && pagefind --site dist`, which generates the site and then indexes all pages into `dist/pagefind/` for the search modal.
+The `npm run build` command chains `astro build && pagefind --site dist --output-subdir _pagefind`, which generates the site and then indexes all pages into `dist/_pagefind/` for the search modal.
 
 ## Project Structure
 
@@ -162,5 +162,5 @@ After editing, open a PR into `staging` (see [Staging and production](#staging-a
 
 - **Build fails with MDX errors**: Angle-bracket autolinks (`<https://...>`) are not valid in `.mdx` files. Use `[link text](url)` syntax instead.
 - **Iframes not loading**: Google Sheets/Docs embeds require `sandbox="allow-scripts allow-same-origin"`. The `GoogleEmbed` component handles this automatically.
-- **Search not working**: Pagefind builds the search index during `npm run build` (via the `pagefind --site dist` post-build step). It won't work during `npm run dev` — use `npm run preview` to test search locally.
+- **Search not working**: Pagefind builds the search index during `npm run build` (via the `pagefind --site dist --output-subdir _pagefind` post-build step). It won't work during `npm run dev` — use `npm run preview` to test search locally.
 - **Type errors on build**: Run `npm run check` to diagnose TypeScript/Astro type issues before building.

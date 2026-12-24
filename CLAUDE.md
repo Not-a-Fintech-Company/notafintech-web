@@ -189,7 +189,7 @@ Both load `async` and use `is:inline` directives. They are omitted when `CF_PAGE
 - X-Content-Type-Options: nosniff
 - Referrer-Policy: strict-origin-when-cross-origin
 - Permissions-Policy: camera/mic/geolocation denied
-- CSP scoped to `'self' 'unsafe-inline'` plus Plausible/GTM/GA for scripts, `https://*.google-analytics.com` for connect, `https://docs.google.com` for frame
+- CSP scoped to `'self' 'unsafe-inline' 'wasm-unsafe-eval'` plus Plausible/GTM/GA for scripts (Pagefind search is WebAssembly and fails without `'wasm-unsafe-eval'`), `https://*.google-analytics.com` for connect, `https://docs.google.com` for frame
 - Immutable cache `max-age=31536000` on `/_astro/*`, `/pagefind/*`, `/fonts/*` (Astro content-hashes these filenames)
 
 ### Trust signals

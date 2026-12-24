@@ -61,6 +61,21 @@ scripts/                 # One-off generation helpers (e.g. generate-font-fallba
 wrangler.jsonc           # Local Wrangler CLI deploys only — Git-connected Pages doesn't use it
 ```
 
+## Staging and production
+
+| Branch | Site | How changes get there |
+|---|---|---|
+| `staging` | https://staging.notafintech.co | Merge a feature branch PR into `staging` |
+| `main` | https://www.notafintech.co | Merge a PR from `staging` into `main` |
+
+1. Branch from `staging` and open a PR back into `staging`.
+2. After it merges, review the result on the staging site.
+3. Open a PR from `staging` into `main` to release: `gh pr create --base main --head staging`.
+
+`main` only accepts PRs with passing checks. Release with a **merge commit**, not a squash, so the two branches keep a shared history. If something lands on `main` directly (a hotfix or a Dependabot security PR), merge `main` back into `staging` afterwards.
+
+Staging differs from production in two ways: `public/_headers` sends `X-Robots-Tag: noindex` on the staging hostname, and `BaseLayout.astro` omits analytics when `CF_PAGES_BRANCH` is anything other than `main`. Staging is publicly reachable, so don't put confidential drafts there.
+
 ## Deploying to Cloudflare Pages
 
 ### Option A: Connect via Git (recommended)
@@ -110,6 +125,8 @@ Cloudflare will automatically rebuild on every push to the configured branch.
    - If the domain is on an external registrar, point the DNS to Cloudflare's nameservers or add a CNAME record pointing to `<project-name>.pages.dev`.
 5. Set up a Cloudflare redirect rule to redirect `notafintech.co` → `www.notafintech.co` (301).
 
+6. For staging, add `staging.notafintech.co` as a custom domain too, then edit its DNS record so the CNAME target is `staging.notafintech.pages.dev` (proxied). The default target, `notafintech.pages.dev`, would serve production.
+
 The custom domain and redirect rules are configured entirely through the Cloudflare dashboard.
 
 ## Environment Variables
@@ -139,7 +156,7 @@ All content lives in `src/content/pages/`. To add or edit pages:
 
 For guides, populate the `authors` field as an array of `{name, url}` objects — these render as a visible byline on the article page and as `Person` objects in the Article JSON-LD.
 
-After editing, push to the configured branch and Cloudflare will rebuild automatically. Each push also triggers the IndexNow GitHub Action which submits all sitemap URLs to Bing, Yandex, Naver, and Seznam.
+After editing, open a PR into `staging` (see [Staging and production](#staging-and-production)). Each production release also triggers the IndexNow GitHub Action which submits all sitemap URLs to Bing, Yandex, Naver, and Seznam.
 
 ## Troubleshooting
 

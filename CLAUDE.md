@@ -157,7 +157,7 @@ Two services configured in `BaseLayout.astro`:
 - **Plausible Analytics** — primary, privacy-friendly. Script ID: `pa-W0Dq5s5xrg0nZbo6PsWi5`
 - **Google Analytics** — measurement ID: `G-VJXL7WCFNM`
 
-Both load `async` and use `is:inline` directives.
+Both load `async` and use `is:inline` directives. They are omitted when `CF_PAGES_BRANCH` is set to anything other than `main` (staging and previews).
 
 ## SEO
 
@@ -199,7 +199,9 @@ Both load `async` and use `is:inline` directives.
 
 ## Deployment
 
-**Host**: Cloudflare Pages with Git integration (auto-deploys on push to `main`).
+**Host**: Cloudflare Pages with Git integration.
+- **Production**: `main` → `www.notafintech.co`. PR-only, with required checks; release by merging a `staging` → `main` PR with a merge commit
+- **Staging**: `staging` → `staging.notafintech.co` (noindex via `_headers`, no analytics). Feature branches target `staging`, not `main`
 - **Project name**: `notafintech` (on Cloudflare)
 - **Build command**: `npm run build`
 - **Build output directory**: `dist`

@@ -17,3 +17,7 @@
 # Self-hosted fonts — same idea
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Staging is public but must stay out of search results
+https://staging.notafintech.co/*
+  X-Robots-Tag: noindex, nofollow

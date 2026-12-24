@@ -4,7 +4,7 @@ description: A list of questions to answer in order to launch a fintech product 
 section: guides
 template: article
 publishedAt: 2022-04-12
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 authors:
   - name: Seema Amble
     url: https://www.linkedin.com/in/seema-amble-b404126/
@@ -56,7 +56,7 @@ The goal of this guide is to provide a list of questions to answer in order to l
    * Example: Figure out if the ITIN set-up number a) useful b) feasible). If you can get the ITIN number, will that be enough to get someone to set-up an account?
 * What is the functional appeal and what is the emotional appeal? What feeling do I want customers to feel when they use my product?
 * What are the minimum features needed to make this work? (e.g. how are customers sending funds to their cards? Do they need a check deposit feature?)
-* What do you think is the best way to get this product into consumers hands? Where will you find them? How do you build trust?
+* What do you think is the best way to get this product into consumers' hands? Where will you find them? How do you build trust?
 
 
 ### Action Items
@@ -81,7 +81,7 @@ The goal of this guide is to provide a list of questions to answer in order to l
 
 ### Other Notes
 * It's ok to pick the wrong product to start! Chris Britt at Chime started with a rewards product and then pivoted into the 2 day early deposit product, but if you don't have a product, you can't get to the next downstream decision
-* You can "cheat" for a while by building on a BaaS provider (e.g. Unit, Treasury Prime, Synapse) - a number of players were built on top of Synapse, then went with someone like Galileo after things were working (e.g. Point, Empower, Dave). This movement is fairly well-documented too!  Some never leave the BaaS provider and just focus on product differentiation and scaling (Mercury)
+* You can "cheat" for a while by building on a BaaS provider (e.g. Unit, Treasury Prime) - a number of players were built on top of Synapse, then went with someone like Galileo after things were working (e.g. Point, Empower, Dave). Synapse itself filed for bankruptcy in April 2024, so ask any provider what happens to your program and customer funds if it fails. This movement is fairly well-documented too!  Some never leave the BaaS provider and just focus on product differentiation and scaling (Mercury)
 ***
 
 ## Months 1-3
@@ -101,14 +101,14 @@ The goal of this guide is to provide a list of questions to answer in order to l
 ### Action Items
 * Finalize secondary product features (e.g. do they need ATM network access?)
 * Talk to the BaaS providers and the partner banks, [get price quotes](/guides/n-steps-to-closing-a-bank-partner/#example-fees-for-savings-product), negotiate for best fit and terms.
-* Figure out compliance needs to launch.  Many times this involved finding a compliance consultant that can help you set-up compliance program (policies and procedures).  This will make you look more competent in the eyes of a bank (most banks want a dedicated compliance officer - you can use a consultant to start and then once things are up and running, you can hire in-house).
+* Figure out compliance needs to launch.  Many times this involves finding a compliance consultant that can help you set up a compliance program (policies and procedures).  This will make you look more competent in the eyes of a bank (most banks want a dedicated compliance officer - you can use a consultant to start and then once things are up and running, you can hire in-house).
 * Build model for economics - [models](/models) can be found here
 * Identify engineering needs, where to hire to get an MVP out the door, and what is necessary for launch
 * Read the regulatory handbooks and guides yourself to get familiar with what you are allowed to build and required to do to launch the product
 
 
 ### Deliverables
-* Start negotiating agreements with banking providers and other vendors. Different vendors and products will have different pricing models (revenue share versus a-la carte versus)
+* Start negotiating agreements with banking providers and other vendors. Different vendors and products will have different pricing models (revenue share versus a la carte)
 * Hire compliance consultant or compliance shop
 * Hire dev shop if needed
 * If building credit product, start looking for underwriting / credit lead or consulting shop
@@ -119,7 +119,7 @@ The goal of this guide is to provide a list of questions to answer in order to l
 * Banks care about a few things:
     1. Is this worth their time? Will you drive meaningful revenue to them on your core product?
     2. Risk you are bringing them from a fraud, money laundering, compliance front.
-    3. How fast you will grow? A customer acquisition model to project 3-5 year growth is a good start.
+    3. How fast will you grow? A customer acquisition model to project 3-5 year growth is a good start.
 * Drawing out every functional component of your "stack" at this early stage and understanding the interplay between them can help you get it out of your head.
 
 
@@ -159,9 +159,9 @@ The goal of this guide is to provide a list of questions to answer in order to l
 * Finalize compliance processes
     * How are you onboarding customers
     * How will you notify the banks of complaints
-    * How will you apply sanctions list compliance and filing SARs
+    * How will you apply sanctions list compliance and file SARs
     * Finish a version of your compliance policies (e.g. how do you assess the risk of individual transactions? Account takeover?)
-    * Make sure things like information security and physical security procedures process are also in place
+    * Make sure things like information security and physical security procedures are also in place
 * Hire lawyers to write up things like disclosures & agreements (depending on product starting with)
 * Find a card printer if issuing a card
 

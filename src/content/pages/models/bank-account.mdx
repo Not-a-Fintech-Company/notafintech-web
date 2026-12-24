@@ -5,7 +5,7 @@ section: models
 template: model
 hideSidebar: true
 publishedAt: 2026-02-19
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 ---
 
 import GoogleEmbed from '../../../components/ui/GoogleEmbed.astro';
@@ -27,8 +27,8 @@ Key inputs to set:
 * **Yield earned on deposits** — the rate at which you deploy customer balances (Fed funds rate for the simplest model; asset yield if you're using the deposits to fund lending)
 * **APY paid to customer** — what you pay back (0% for most checking; 4-5% for high-yield savings competing on rate)
 * **Debit transactions per active month and average ticket size** — drives interchange volume
-* **Net interchange rate** — capped at ~0.21¢ + 0.05% per debit transaction for banks with over $10B in assets (Durbin Amendment); 1.0-1.5% for smaller banks
-* **Monthly account fee, overdraft fee revenue** — fee-based revenue (overdraft revenue increasingly regulated; size conservatively)
+* **Net interchange rate** — capped at 21¢ + 0.05% per debit transaction, plus 1¢ for eligible issuers, for banks with over $10B in assets (Durbin Amendment). A federal appeals court ruled against this cap in October 2026; it stays in effect while the Fed seeks a rehearing. 1.0-1.5% for smaller banks
+* **Monthly account fee, overdraft fee revenue** — fee-based revenue (size overdraft revenue conservatively)
 * **Per-account servicing cost** — card issuance, fraud, customer support, compliance, hosting, allocated per account
 
 The output rolls up to per-account annual net interest income, fee income, total revenue, fully-loaded cost, and net profit. A sensitivity grid at the bottom shows how net profit shifts across different deposit balance assumptions — useful for figuring out which customer segments are actually worth acquiring.
@@ -38,7 +38,7 @@ The output rolls up to per-account annual net interest income, fee income, total
 * Single-product simplification. Most neobanks bundle checking + savings + debit; this models one product at a time
 * Interchange revenue scales linearly with transaction count; doesn't model spend cyclicality or seasonality
 * Inactive accounts aren't separately modeled — assume the balance figure represents an active account
-* Overdraft fees are modeled as % of accounts × fees per occurrence; CFPB rule changes may compress this revenue stream
+* Overdraft fees are modeled as % of accounts × fees per occurrence; the CFPB rule that would have limited these fees at large banks was repealed in May 2025
 * No customer lifetime modeling — outputs are steady-state annual figures, not LTV
 
 ## Related

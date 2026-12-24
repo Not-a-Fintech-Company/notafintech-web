@@ -4,10 +4,10 @@ description: Compliance documents and policy templates for fintech operators.
 section: docs
 template: section-index
 publishedAt: 2020-12-15
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 ---
 
-Here are a collection of policy and procedure documents for what it takes to launch a new product.
+Here is a collection of policy and procedure documents for what it takes to launch a new product.
 
 ## Policies
 * [BSA/AML/OFAC](/docs/bsa/)
@@ -17,12 +17,8 @@ Here are a collection of policy and procedure documents for what it takes to lau
 * [Information Security Program and Policies](https://docs.google.com/document/d/19b9vL85524hHLElJ3O5xnEOrgvgRKbgQxjiM89196Fo/edit?usp=sharing)
 * [Risk Management Program](https://docs.google.com/document/d/1qgyq3FoQONMVCYQd-iBTreOwZWmN0G15046zZzJF16Y/edit?usp=sharing)
 
-## Procedures
-* TBD
-
 ## Strategy Docs
 * [Credit Card Business Trunk](/docs/credit-card-trunk/)
-* More to come...
 
 Thanks to the following people for providing documents so far:
 * [Mark Kallal](https://www.linkedin.com/in/mkallal/) at [Maquette Advisors](https://www.maquetteadvisors.com/)

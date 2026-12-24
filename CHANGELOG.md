@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-24 — Content fact, formatting, and typo fixes
+
+### Fixed
+- **Facts**: debit interchange cap (21¢, not 0.21¢), repealed CFPB overdraft rule, official CIP customer notice wording, Synapse bankruptcy, Privacy.com's rename to Lithic, Allpoint owner and ATM counts, CIP/RDFI/ODFI glossary entries
+- **Formatting**: tab-indented lists in the 14 steps guide rendered as code blocks; `:::note` showed as literal text on the BSA policy
+- **Unfinished text**: removed empty headings and "TBD" placeholders, and the "improving every week" claim in the hero
+- Typos across the five guides
+
+---
+
 ## 2026-10-25 — Repo renamed to `notafintech-web`, 1Password migration docs
 
 ### Changed

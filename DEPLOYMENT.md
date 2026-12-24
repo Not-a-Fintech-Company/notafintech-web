@@ -4,7 +4,7 @@ This site is built with [Astro](https://astro.build) + [Tailwind v4](https://tai
 
 ## Prerequisites
 
-- Node.js 20+ (Tailwind v4 requirement; latest LTS recommended)
+- Node.js 22.23.4+ (Astro 7 requirement; the version in `.nvmrc` is recommended)
 - npm
 - A Cloudflare account (for production deployment)
 
@@ -18,7 +18,7 @@ npm run build        # Build for production (output to dist/) with Pagefind inde
 npm run preview      # Preview the production build locally
 ```
 
-The `npm run build` command chains `astro build && pagefind --site dist`, which generates the site and then indexes all pages into `dist/pagefind/` for the search modal.
+The `npm run build` command chains `astro build && pagefind --site dist --output-subdir _pagefind`, which generates the site and then indexes all pages into `dist/_pagefind/` for the search modal.
 
 ## Project Structure
 
@@ -86,7 +86,7 @@ Staging differs from production in two ways, both keyed on `CF_PAGES_BRANCH` bei
 4. Configure the build settings:
    - **Build command:** `npm run build`
    - **Build output directory:** `dist`
-   - **Node.js version:** Set the environment variable `NODE_VERSION` to `20` or later (Tailwind v4 requires Node 20+; Cloudflare's current default of Node 22 works).
+   - **Node.js version:** Read from `.nvmrc`. Don't set a `NODE_VERSION` environment variable to anything older than 22.23.4, which Astro 7 requires.
 5. Click **Save and Deploy**.
 
 Cloudflare will automatically rebuild on every push to the configured branch.
@@ -162,5 +162,5 @@ After editing, open a PR into `staging` (see [Staging and production](#staging-a
 
 - **Build fails with MDX errors**: Angle-bracket autolinks (`<https://...>`) are not valid in `.mdx` files. Use `[link text](url)` syntax instead.
 - **Iframes not loading**: Google Sheets/Docs embeds require `sandbox="allow-scripts allow-same-origin"`. The `GoogleEmbed` component handles this automatically.
-- **Search not working**: Pagefind builds the search index during `npm run build` (via the `pagefind --site dist` post-build step). It won't work during `npm run dev` — use `npm run preview` to test search locally.
+- **Search not working**: Pagefind builds the search index during `npm run build` (via the `pagefind --site dist --output-subdir _pagefind` post-build step). It won't work during `npm run dev` — use `npm run preview` to test search locally.
 - **Type errors on build**: Run `npm run check` to diagnose TypeScript/Astro type issues before building.

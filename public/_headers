@@ -4,14 +4,18 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; frame-src https://docs.google.com; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://plausible.io https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://plausible.io https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; frame-src https://docs.google.com; base-uri 'self'; form-action 'self'
 
 # Astro emits content-hashed filenames here — safe to cache forever
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Pagefind static index — content-hashed; safe to cache long
-/pagefind/*
+# Pagefind index data — content-hashed; safe to cache long. The scripts beside
+# it (pagefind.js, pagefind-worker.js) keep fixed names, so they must revalidate:
+# a cached worker also keeps enforcing the CSP it was first served with.
+/_pagefind/fragment/*
+  Cache-Control: public, max-age=31536000, immutable
+/_pagefind/index/*
   Cache-Control: public, max-age=31536000, immutable
 
 # Self-hosted fonts — same idea

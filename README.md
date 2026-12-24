@@ -6,7 +6,7 @@ All content is licensed under [CC0 1.0 Universal](https://creativecommons.org/pu
 
 ## Stack
 
-- **[Astro 6](https://astro.build)** — static site generator (output: 'static')
+- **[Astro 7](https://astro.build)** — static site generator (output: 'static')
 - **[Tailwind v4](https://tailwindcss.com)** — CSS-first config via `@theme` directive
 - **[Preact](https://preactjs.com)** — interactive calculator islands (`client:load`)
 - **[Pagefind](https://pagefind.app)** — client-side search (⌘K opens a custom modal)

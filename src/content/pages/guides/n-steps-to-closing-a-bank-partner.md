@@ -77,7 +77,7 @@ Get to know each other and explain what you're building, your background, the ma
    * Depending on their experience and aggression, it will either be over or underpriced, and really not much room in-between. Expect this and know the general metrics.
    * Most likely, you are the riskiest business to bank, assume the pricing is expensive unless you're negotiating for your next sponsor bank with a proven business model.
    * The market is so fresh that bank pricing is all over the map. We've seen integration pricing starting at $12k and spanning to $250k. Fight for pricing that works for you, it is flexible.
-   * Interchange splits are important -- go in with a percentage of total you'd be comfortable with and negotiate hard (like you would for anything). Again, it is flexible.
+   * Interchange splits are important — go in with a percentage of total you'd be comfortable with and negotiate hard (like you would for anything). Again, it is flexible.
 
 
 ### Example fees for Savings product:

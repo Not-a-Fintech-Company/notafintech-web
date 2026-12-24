@@ -4,7 +4,7 @@ description: A comprehensive guide covering processors, bank partners, card part
 section: guides
 template: article
 publishedAt: 2021-02-28
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 authors:
   - name: Jeremy Black
     url: https://www.linkedin.com/in/jeremywblack/
@@ -91,7 +91,7 @@ Your processor will include their IVR service as part of your overall agreement.
 
 **Live customer support**
 
-Your processor can provide live customer support by phone for your customers. I wouldn't recommend using this service except in circumstances where you require 24-hour live call centre staffing. Your customers will use a number of channels to interact with your team, and not all support cases will be specific to an individual customer account. Separating support duties between your own staff and your processors call centre will make the customer experience feel janky.
+Your processor can provide live customer support by phone for your customers. I wouldn't recommend using this service except in circumstances where you require 24-hour live call centre staffing. Your customers will use a number of channels to interact with your team, and not all support cases will be specific to an individual customer account. Separating support duties between your own staff and your processor's call centre will make the customer experience feel janky.
 
 **Dispute resolution**
 
@@ -122,7 +122,7 @@ Monthly minimums scaling from $5k-$25k over the first 36 months of your contract
 
 ### Setup
 
-The growth and maturity of challenger banking means that most partner banks have experience with at least one wildly successful program manager. Each new program manager's potential is being measured against the Chime's and Square's of the world. The bank is investing scarce resources with each new partnership so you need to approach the conversation in the same way you approach investors.
+The growth and maturity of challenger banking means that most partner banks have experience with at least one wildly successful program manager. Each new program manager's potential is being measured against the Chimes and Squares of the world. The bank is investing scarce resources with each new partnership so you need to approach the conversation in the same way you approach investors.
 
 #### Diligence
 
@@ -146,7 +146,7 @@ Most banks will ask a program manager to have a dedicated compliance officer wit
 #### Compliance Processes to outline
 
 1. notifying the bank about customer complaints filed through regulatory bodies as well as any contact from regulatory bodies or law enforcement
-2. clearing sanctions list hits that false-positives
+2. clearing sanctions list hits that are false positives
 3. filing suspicious activity reports (SARs)
 
 #### Risk Policies
@@ -181,7 +181,7 @@ In most cases you will share customer data directly with the bank.
 
 The first thing to note is that your bank partner will not be setting up accounts for each of your individual customers. Customer balances will be held in a "Cardholder Funds Account" (aka. pooled funds account) that is *for the benefit of* (FBO) your cardholders. This account will hold the total sum of all available customer balances, although in more advanced architectures you can fund these balances "just in time", meaning that you can sweep funds to a separate interest bearing account at another institution.
 
-In this setup, cardholders will still have access to a routing number and unique account number which can be used for direct deposit. The account number is set by your processor, and much like a BIN, will have a unique first few digits that correspond to your program. This way, the bank can easily route incoming funds to your cardholder funds account
+In this setup, cardholders will still have access to a routing number and unique account number which can be used for direct deposit. The account number is set by your processor, and much like a BIN, will have a unique first few digits that correspond to your program. This way, the bank can easily route incoming funds to your cardholder funds account.
 
 ### Deal Terms
 
@@ -277,7 +277,7 @@ If you want to offer surcharge-free ATM access you will need to join Moneypass, 
 
 **Moneypass**: owned by Fiserv. Most ATM locations are in community banks. Moneypass has lower transaction fees but the process for getting setup (legal, technical, etc.) seemed like it would be full of friction. I didn't move forward with Moneypass last time I had to make this decision so I'd be curious to hear from others who did.
 
-**Allpoint**: owned by Cardtronics, it is the largest ATM network with the US with 55k ATMs. Most ATMs are located in retailers like Walgreens and Target. Allpoint transaction fees are more expensive than Moneypass, but setup is easy (4-6 weeks) and their location finder API works as advertised.
+**Allpoint**: owned by NCR Atleos, it has about 55k ATMs worldwide, roughly 40k of them in the US. Most ATMs are located in retailers like Walgreens and Target. Allpoint transaction fees are more expensive than Moneypass, but setup is easy (4-6 weeks) and their location finder API works as advertised.
 
 ## Bonus Content
 
@@ -289,11 +289,11 @@ If you want to offer surcharge-free ATM access you will need to join Moneypass, 
 
 ACH - [Automated clearing house](https://en.wikipedia.org/wiki/Automated_clearing_house)
 
-RDFI - Receiving Depository Financial Institute
+RDFI - Receiving Depository Financial Institution
 
-ODFI - Originating Depository Financial Institute
+ODFI - Originating Depository Financial Institution
 
-CIP - Customer Information Program
+CIP - Customer Identification Program
 
 KYC - Know Your Customer
 

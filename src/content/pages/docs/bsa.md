@@ -4,17 +4,15 @@ description: A sample Bank Secrecy Act / Anti-Money Laundering / OFAC policy doc
 section: docs
 template: article
 publishedAt: 2026-02-19
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 authors:
   - name: Mark Kallal
     url: https://www.linkedin.com/in/mkallal/
 ---
 
-:::note
-This is a sample policy template. Replace "COMPANY NAME" with your company name and customize to fit your program. A copyable version is available as a [Google Doc](https://docs.google.com/document/d/1o4gM0cZi4fJn9spN57b73PjN-8NBfm4Y/).
-
-Thank you to [Mark Kallal](https://www.linkedin.com/in/mkallal/) at [Maquette Advisors](https://www.maquetteadvisors.com/) for providing this sample document.
-:::
+> This is a sample policy template. Replace "COMPANY NAME" with your company name and customize to fit your program. A copyable version is available as a [Google Doc](https://docs.google.com/document/d/1o4gM0cZi4fJn9spN57b73PjN-8NBfm4Y/).
+>
+> Thank you to [Mark Kallal](https://www.linkedin.com/in/mkallal/) at [Maquette Advisors](https://www.maquetteadvisors.com/) for providing this sample document.
 
 ## Table of Contents
 
@@ -137,9 +135,13 @@ U.S. person account relationships require SSN/TIN or EIN information before esta
 
 ##### CIP Customer Notice
 
-Prior to account opening, applicants receive notice that identity-verifying information will be requested through account applications, website postings, or oral notification for phone applications. For joint accounts, notice to one owner for delivery to others is permitted. The required sample language states:
+Prior to account opening, applicants receive notice that identity-verifying information will be requested through account applications, website postings, or oral notification for phone applications. For joint accounts, notice to one owner for delivery to others is permitted. The sample notice in the CIP rule ([31 CFR 1020.220](https://www.law.cornell.edu/cfr/text/31/1020.220)) reads:
 
-> "IMPORTANT INFORMATION ABOUT PROCEDURES FOR OPENING A NEW ACCOUNT: To help the government fight terrorism and money laundering funding, Federal law requires all financial institutions to obtain, verify, and record information identifying each account-opening person. When you open an account, we request your name, address, date of birth, and other identifying information. We may also request driver's license or other identifying documents."
+> Important Information About Procedures for Opening a New Account
+>
+> To help the government fight the funding of terrorism and money laundering activities, Federal law requires all financial institutions to obtain, verify, and record information that identifies each person who opens an account.
+>
+> What this means for you: When you open an account, we will ask for your name, address, date of birth, and other information that will allow us to identify you. We may also ask to see your driver's license or other identifying documents.
 
 ##### CIP Third-Party Reliance
 

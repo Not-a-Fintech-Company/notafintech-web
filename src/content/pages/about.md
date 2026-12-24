@@ -15,7 +15,7 @@ What you need to launch a card or a bank account is scattered across sales pitch
 
 ## How we work
 
-People who have worked on these products write the [guides](/guides/), and each byline names the author. The list below also includes reviewers and advisors. The [financial models](/models/) are Google Sheets you can copy and fill in with your own numbers. The [compliance documents](/docs/) are templates, not legal advice, so have a lawyer review anything you adapt.
+People who have worked on these products write the [guides](/guides/), and each byline names the author. The list below also includes reviewers and advisors. The [financial models](/models/) are real spreadsheets that have been used at real businesses. Copy one and fill in your own numbers. The [compliance documents](/docs/) are templates, not legal advice, so have a lawyer review anything you adapt.
 
 ## Contributors
 

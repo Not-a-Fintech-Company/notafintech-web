@@ -1,11 +1,11 @@
 ---
 title: Term Loan Economics Model
-description: Build-your-own fixed-term loan portfolio model — per-loan IRR, charge-offs, cost of funds, and net interest margin for installment lending.
+description: A Google Sheets model for a portfolio of fixed-term loans. Set loan size, APR, losses, funding and costs, and see monthly and yearly profit over five years.
 section: models
 template: model
 hideSidebar: true
 publishedAt: 2026-02-19
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 ---
 
 import GoogleEmbed from '../../../components/ui/GoogleEmbed.astro';
@@ -19,31 +19,32 @@ Make your own copy: [open in Google Sheets](https://docs.google.com/spreadsheets
 
 ## How to use it
 
-Lender-side economics for a fixed-term consumer loan portfolio (e.g. installment loans, personal loans, point-of-sale lending). The model has a loan-level sheet and a portfolio sheet that aggregates a monthly originations vintage forward in time — so you can see both the per-loan IRR and the portfolio-level revenue ramp, charge-off curve, and net contribution margin.
+Work in the Summary tab. Each assumption has a starting value and a yearly rate of change, and the model turns them into five years of loans, revenue, costs and profit. The Detail tab shows the same numbers month by month. The Configs tab has starting values for personal loans, student loan refinancing, mortgages and payday loans. The payday set is a work in progress and shows negative revenue at a one-month term.
 
-Key inputs to set:
+The numbers in the sheet are placeholders, not benchmarks. Replace them with your own before you rely on the output.
 
-* **Average loan size** — typical principal balance at origination
-* **Term** — months until full repayment (12, 24, 36, 48, or 60)
-* **APR** — your lending rate
-* **Origination fee** — % of principal taken upfront
-* **CAC** — fully-loaded customer acquisition cost per funded loan
-* **Annual charge-off rate** — expected losses as % of outstanding balance per year
-* **Cost of funds** — your warehouse or debt facility rate
-* **Servicing cost per loan per month** — allocated cost of payments, collections, customer support
-* **Originations per month** — drives the portfolio-level revenue and loss timing
+Start with these:
 
-The output gives per-loan IRR, per-loan net profit, and a portfolio-level monthly P&L stack showing revenue, charge-offs, cost of funds, and net contribution margin over time. The breakeven analysis surfaces the annual charge-off rate at which a loan flips from profitable to negative.
+* **Loan size, term and APR.** Terms are usually 12, 24, 36, 48 or 60 months
+* **Origination fee:** a percentage of the loan, counted as revenue up front
+* **Growth:** first-month borrowers and the monthly growth rate
+* **Annual loss rate:** applied each month to the outstanding balance
+* **Cost of funds:** the rate on your debt facility
+* **First loss position:** the share of the balance you fund yourself. The model charges cost of funds only on the rest
+* **CAC, origination, servicing and tech costs** per loan
 
-## Modeling assumptions
+The Summary tab shows yearly profit, profit per loan and net margin.
 
-* Charge-offs are smoothed across the life of the loan. Real-world vintages typically take 6-24 months for losses to peak — this is an annualized approximation
-* No prepayment modeling. Loans assumed to run full term, which overstates the duration of received cash flows for high-prepayment products
-* CAC is treated as a one-time origination cost, not amortized across the life of the loan
-* Capital deployment uses a simple revolver assumption; doesn't model the dynamics of a real warehouse line (advance rates, concentration limits, eligibility criteria)
-* All figures are nominal. For NPV/IRR analysis across loans of different terms, you'd need to discount cash flows separately
+## What it leaves out
+
+* Prepayment. Every loan runs to full term, which overstates interest if your borrowers repay early
+* Loss timing. Real losses typically take 6-24 months to peak; this model applies the same rate throughout
+* IRR and NPV. Nothing is discounted, so comparing loans of different lengths takes extra work
+* Warehouse line terms such as advance rates, concentration limits and eligibility rules
+* Approval rates. For now, blend the cost of declined applicants into CAC and origination costs
 
 ## Related
 
-* [Term Loan Unit Economics calculator](/tools/term-loan/) — interactive single-loan calculator (live)
-* [Credit Card Economics Model](/models/credit-card/) — for revolving credit products instead of installment
+* [Credit Card Economics Model](/models/credit-card/) is the version for revolving credit
+
+To check a single loan before you model a portfolio, use the [Term Loan Unit Economics calculator](/tools/term-loan/).

@@ -4,7 +4,7 @@ description: Tactical and strategic advice on bringing a card product to market.
 section: guides
 template: article
 publishedAt: 2020-12-16
-updatedAt: 2026-05-16
+updatedAt: 2026-12-24
 authors:
   - name: Aaron Frank
     url: https://www.linkedin.com/in/arfrank/
@@ -16,7 +16,7 @@ authors:
 
 Welcome to the wild world of card issuing. With 100s of millions of cards issued in the US and more internationally, it's one of the most ubiquitous products around, but also incredibly complex.  The industry operates on the shoulders of giants who have existed for decades and I suggest for those looking for history of cards to read one of the fabulous books that have been written previously on the topic.  The goal of this guide is to provide tactical and strategic advice in how to bring a card to market.
 
-One of the hardest parts of bringing a card to market is solving for each businesses unique order of operations to bring all disparate components together.  That includes bank partners, networks, technology vendors, marketing assets and plans, risk and servicing organizations, compliance programs, debt funding, and more all at once to launch a card.  While some of these pieces can be built in-house, others are much better solved via partnerships, and ultimately take time and money to pull off expediently.  Additionally not all components can be brought onboard in parallel, but need to happen serially. All of this is to say that bringing a card to market is a task with many branching codependent processes.
+One of the hardest parts of bringing a card to market is solving for each business's unique order of operations to bring all disparate components together.  That includes bank partners, networks, technology vendors, marketing assets and plans, risk and servicing organizations, compliance programs, debt funding, and more all at once to launch a card.  While some of these pieces can be built in-house, others are much better solved via partnerships, and ultimately take time and money to pull off expediently.  Additionally not all components can be brought onboard in parallel, but need to happen serially. All of this is to say that bringing a card to market is a task with many branching codependent processes.
 
 ## Table of Contents
 
@@ -36,7 +36,7 @@ One of the hardest parts of bringing a card to market is solving for each busine
 
 ## What product decisions need to be made first?
 
-Defining the card product you want to launch is the first important decision you will need to make in order bring a product to market.  Some features only apply to certain product types (i.e. APR for credit cards), while others apply across all card types.  There are numerous decisions in what it takes to launch a card product, more than can be explicitly written out, so a non-exhaustive list is included below with some definitions.
+Defining the card product you want to launch is the first important decision you will need to make in order to bring a product to market.  Some features only apply to certain product types (i.e. APR for credit cards), while others apply across all card types.  There are numerous decisions in what it takes to launch a card product, more than can be explicitly written out, so a non-exhaustive list is included below with some definitions.
 
 ### Card Product Decisions
 
@@ -50,7 +50,7 @@ Defining the card product you want to launch is the first important decision you
 |  Rewards    | Will the card have a rewards program for use of the card?     | Money Printer goes BRRRR |
 |  Additional Features    | Pay, Virtual Cards, P2P, Remote Deposit Capture, Early Direct Deposit     | Is there anything else you want to enable on your product? |
 
-Depending on the product decisions one makes, will impact the documentation and product features presented to the users.
+The product decisions one makes will impact the documentation and product features presented to the users.
 
 ## How do you choose a card-issuing technology stack?
 
@@ -62,13 +62,13 @@ When it comes to the technology side of the industry, modernization is always ab
 | ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Pass-thru Gateway        | Provides single or multiple network access points via one access point, but almost no other services | FIS, Fiserv, STAR, DPS                                            |
 | Issuing Gateway          | Authorizes and settles transactions, and manage card states, but typically doesn't include core banking and payments. Originally built to sit on top of Core Banking Systems | Marqeta, Stripe                                              |
-| Core Processor           | Connects to the network, authorizes and settles transactions, processes payments, and handles all core accounting requirements | Galileo, CoreCard, i2c, Privacy.com, DPS                          |
-| Core Banking             | Not connected to the network, but able to handle all account and accounting requirements.  With a issuing gateway on top it's how many banks initially brought debit cards to market | Profile, Phoenix, Finacle, Finxact                           |
-| General Service Provider | Bundles together core processing with bank relationship and servicing organization. Ala carte pricing on top of basic relationship | Deserve, Cardworks, TCW, Unit, Synapse, Treasury Prime, Cascade |
+| Core Processor           | Connects to the network, authorizes and settles transactions, processes payments, and handles all core accounting requirements | Galileo, CoreCard, i2c, Lithic (formerly Privacy.com), DPS                          |
+| Core Banking             | Not connected to the network, but able to handle all account and accounting requirements.  With an issuing gateway on top it's how many banks initially brought debit cards to market | Profile, Phoenix, Finacle, Finxact                           |
+| General Service Provider | Bundles together core processing with bank relationship and servicing organization. Ala carte pricing on top of basic relationship | Deserve, Cardworks, TCW, Unit, Treasury Prime, Cascade |
 
 ## What compliance requirements apply to card programs?
 
-An alphabet soup of regulations apply to any product you may want to launch, but given the work of countless others it's easier now than ever.
+An alphabet soup of regulations applies to any product you may want to launch, but given the work of countless others it's easier now than ever.
 
 ### What primary documents does a card program need?
 
@@ -94,7 +94,7 @@ Here is a non-exhaustive list of regulations that need to be addressed as one bu
 
 ## How do you manage card-program risk?
 
-One of the most complex and key components of running any program is understanding and managing risk. This needs to be considered continuously during a live program, and also analyzed at critical points of customer interactions lifecycle.
+One of the most complex and key components of running any program is understanding and managing risk. This needs to be considered continuously during a live program, and also analyzed at critical points of the customer interaction lifecycle.
 
 ### What are the key customer lifecycle events?
 
@@ -113,7 +113,7 @@ There are many types of identity theft: stolen, family, synthetic, and **more.**
 
 #### Transactional
 
-Transactional fraud refers to fraud that occurs at spend time.  It has the potential for a large customer impact as if fraud is suspected and an account blocked temporarily while investigated, it prevents the user from being able use one of the primary features of the product.
+Transactional fraud refers to fraud that occurs at spend time.  It has the potential for a large customer impact as if fraud is suspected and an account blocked temporarily while investigated, it prevents the user from being able to use one of the primary features of the product.
 
 There are constantly evolving patterns of transactional fraud, and the controls necessary to prevent it require heuristics around spend patterns, spend velocity, account age, as well as leveraging models built around overall fraud trends per MCC and Merchant.
 
@@ -125,7 +125,7 @@ Some of the controls you would configure include things like:
 * Spend threshold based upon age of account
 * Spend thresholding based upon type of transaction (e.g., ATM, POS, Originated ACH Debit, etc.)
 
-Upon crossing any control threshold, or triggering any hard flags, there are a few ways to handle an account. Primarily these consist of a allowlist, blocklist, and graylist, with other subtleties around soft blocking versus hard blocking.
+Upon crossing any control threshold, or triggering any hard flags, there are a few ways to handle an account. Primarily these consist of an allowlist, blocklist, and graylist, with other subtleties around soft blocking versus hard blocking.
 
 ## How do you fund a credit card program?
 
@@ -133,7 +133,7 @@ For credit programs, debt is what will fuel your ability to grow.  The business 
 
 > For revolving credit programs, a heuristic that is useful in figuring out what percentage of your customers and receivable will be revolving, and using that as a multiple of your APR to find your break even point on your debt.
 >
-> So if your cost of funds is 8% and 15% of your customers revolve monthly, that ends of up being roughly 30% of your receivables at the end of the month.  This leads you to an approximate cost of funds of 26.67%. While not an exact number, this is an approximate APR where you will break even on the portfolio at large.
+> So if your cost of funds is 8% and 15% of your customers revolve monthly, that ends up being roughly 30% of your receivables at the end of the month.  This leads you to an approximate cost of funds of 26.67%. While not an exact number, this is an approximate APR where you will break even on the portfolio at large.
 >
 
 ## How do you choose a sponsor bank?
@@ -144,7 +144,7 @@ Choosing a bank partner is the most critical of all partnership decisions.   A l
 
 ### Major Networks
 
-Issuing cards is dominated by two players at the network level, Visa and Mastercard.  Choosing a network is a dependent on a bunch of variables including bank partner membership, processor network integrations, card printer certifications, and cobranded volume incentives.
+Issuing cards is dominated by two players at the network level, Visa and Mastercard.  Choosing a network is dependent on a bunch of variables including bank partner membership, processor network integrations, card printer certifications, and cobranded volume incentives.
 
 Currently the major differences between the two networks are laid out below in a simple pro/cons list.
 
@@ -163,7 +163,7 @@ Besides acceptance, the one main drawback of these two networks is customer perc
 
 #### Debit and ATM Networks
 
-While not a major differentiator anymore, debit networks are a requirement for all debit cards issued inside the US due to the Durbin Amendment. For most major banks in the US, dual routing (the Durbin Requirement) is usually done by the major networks wholly owned debit networks (Visa -> Interlink, Mastercard -> Maestro).  For NeoBanks, a common ATM network provider is AllPoint, which is provides ~40,000 ATMs throughout the us.  There are other Interbank or Pin Debit networks that provide ATM access and a list can be found on this Wikipedia [page](https://en.wikipedia.org/wiki/Interbank_network#United_States).
+While not a major differentiator anymore, debit networks are a requirement for all debit cards issued inside the US due to the Durbin Amendment. For most major banks in the US, dual routing (the Durbin Requirement) is usually done by the major networks' wholly owned debit networks (Visa -> Interlink, Mastercard -> Maestro).  For NeoBanks, a common ATM network provider is AllPoint, which provides ~40,000 ATMs throughout the US.  There are other Interbank or Pin Debit networks that provide ATM access and a list can be found on this Wikipedia [page](https://en.wikipedia.org/wiki/Interbank_network#United_States).
 
 ## How do you build card servicing operations?
 
@@ -186,7 +186,7 @@ Higher risk transactions, such as changing customer address, and lower frequency
 
 ### Back Office
 
-The back office component of servicing nowadays includes everything from email to text to live phone agent to IVR.  When managing a servicing organization for a card product, its important to understand and drive customer interaction patterns to the most efficient means of resolution. Card businesses work hard to ensure that their economies of scale don't break down at scale by having too many costly customer interaction touchpoints.  This is why for a long time, and even today, IVR dominates a lot of initial customer inquiry calls to reduce the cost to the organization.  *Nowadays focusing on making useful and highly functional self service applications is a high priority as it drives customer happiness and also keeps cost low for the business*.
+The back office component of servicing nowadays includes everything from email to text to live phone agent to IVR.  When managing a servicing organization for a card product, it's important to understand and drive customer interaction patterns to the most efficient means of resolution. Card businesses work hard to ensure that their economies of scale don't break down at scale by having too many costly customer interaction touchpoints.  This is why for a long time, and even today, IVR dominates a lot of initial customer inquiry calls to reduce the cost to the organization.  *Nowadays focusing on making useful and highly functional self service applications is a high priority as it drives customer happiness and also keeps cost low for the business*.
 
 There is a laundry list of the things a back office might need to accomplish for the customer, an abridged list is below of the incidents that might need to be handled, and one goal of this project is to include a procedure manual for each of them.
 
@@ -210,7 +210,7 @@ There is a laundry list of the things a back office might need to accomplish for
 
 ## How do you market a card product?
 
-Finding product marketing fit is never easy in this industry. With incumbents having 100s of millions of dollars at their disposal for acquisition, its always an uphill battle to break through the noise, so focusing on niches and truly understanding your customer acquisition cost are key.
+Finding product marketing fit is never easy in this industry. With incumbents having 100s of millions of dollars at their disposal for acquisition, it's always an uphill battle to break through the noise, so focusing on niches and truly understanding your customer acquisition cost are key.
 
 ## Resources
 

@@ -72,7 +72,7 @@ wrangler.jsonc           # Local Wrangler CLI deploys only — Git-connected Pag
 2. After it merges, review the result on the staging site.
 3. Open a PR from `staging` into `main` to release: `gh pr create --base main --head staging`.
 
-`main` only accepts PRs with passing checks. Release with a **merge commit**, not a squash, so the two branches keep a shared history. If something lands on `main` directly (a hotfix or a Dependabot security PR), merge `main` back into `staging` afterwards.
+`staging` is the repo's default branch, so new PRs and Dependabot security PRs target it. `main` only accepts PRs with passing checks. Release with a **merge commit**, not a squash, so the two branches keep a shared history. If something lands on `main` directly (a hotfix), merge `main` back into `staging` afterwards.
 
 Staging differs from production in two ways, both keyed on `CF_PAGES_BRANCH` being anything other than `main`: `BaseLayout.astro` adds a `noindex` meta tag to every page and omits analytics. `public/_headers` also sends `X-Robots-Tag: noindex` on the staging hostname, which covers PDFs and other non-HTML files. Don't block staging in `robots.txt`: crawlers have to fetch a page to see its `noindex`. Staging is publicly reachable, so don't put confidential drafts there.
 

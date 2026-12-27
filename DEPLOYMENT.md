@@ -4,7 +4,7 @@ This site is built with [Astro](https://astro.build) + [Tailwind v4](https://tai
 
 ## Prerequisites
 
-- Node.js 22.23.4+ (Astro 7 requirement; the version in `.nvmrc` is recommended)
+- Node.js 26+ (the version in `.nvmrc` is recommended)
 - npm
 - A Cloudflare account (for production deployment)
 
@@ -86,7 +86,7 @@ Staging differs from production in two ways, both keyed on `CF_PAGES_BRANCH` bei
 4. Configure the build settings:
    - **Build command:** `npm run build`
    - **Build output directory:** `dist`
-   - **Node.js version:** Read from `.nvmrc`. Don't set a `NODE_VERSION` environment variable to anything older than 22.23.4, which Astro 7 requires.
+   - **Node.js version:** Read from `.nvmrc`. Use an exact version there, not a codename like `lts/*`, which Cloudflare doesn't support. Don't set a `NODE_VERSION` environment variable, so `.nvmrc` stays the only pin.
 5. Click **Save and Deploy**.
 
 Cloudflare will automatically rebuild on every push to the configured branch.

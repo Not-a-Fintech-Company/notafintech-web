@@ -205,7 +205,7 @@ Both load `async` and use `is:inline` directives. They are omitted when `CF_PAGE
 - **Project name**: `notafintech` (on Cloudflare)
 - **Build command**: `npm run build`
 - **Build output directory**: `dist`
-- **Node version**: 22.23.4 or newer (Astro 7 requirement); pinned in `.nvmrc`, which CI and Cloudflare both read
+- **Node version**: 26 (LTS); pinned to an exact version in `.nvmrc`, which CI and Cloudflare both read
 - **Primary domain**: `www.notafintech.co` (canonical)
 - **Redirect**: `notafintech.co` → `www.notafintech.co` (Cloudflare redirect rule)
 - **Pages URL**: `notafintech.pages.dev`

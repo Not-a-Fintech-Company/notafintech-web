@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-27 — Node 26 for builds
+
+### Changed
+- Builds move from Node 22 to Node 26 LTS (`.nvmrc` 26.15.1, `engines` `>=26.0.0`). CI and Cloudflare Pages both read `.nvmrc`. The site is static, so nothing changes at runtime
+
+---
+
 ## 2026-12-24 — Content fact, formatting, and typo fixes
 
 ### Fixed

@@ -133,7 +133,7 @@ const extraSchemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
     {/* Analytics — production builds only */}
     {isProduction && (
       <Fragment>
-        {/* Plausible (privacy-friendly, primary) */}
+        {/* Plausible (privacy-friendly) */}
         <script is:inline async src="https://plausible.io/js/pa-W0Dq5s5xrg0nZbo6PsWi5.js"></script>
         <script is:inline>
           window.plausible = window.plausible || function () {
@@ -141,15 +141,6 @@ const extraSchemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
           };
           plausible.init = plausible.init || function (i) { plausible.o = i || {}; };
           plausible.init();
-        </script>
-
-        {/* Google Analytics (kept alongside Plausible) */}
-        <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-VJXL7WCFNM"></script>
-        <script is:inline>
-          window.dataLayer = window.dataLayer || [];
-          function gtag() { dataLayer.push(arguments); }
-          gtag('js', new Date());
-          gtag('config', 'G-VJXL7WCFNM');
         </script>
       </Fragment>
     )}

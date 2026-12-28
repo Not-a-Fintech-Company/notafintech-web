@@ -1,6 +1,9 @@
 # Changelog
 
-## 2026-12-27 — Node 26 for builds
+## 2026-12-27 — Node 26 for builds, GA4 removed, secret scanning
+
+### Removed
+- Google Analytics 4 (#43). The gtag script is gone from every page, and the CSP no longer allows Google's analytics hosts. Plausible is the only analytics service
 
 ### Changed
 - Builds move from Node 22 to Node 26 LTS (`.nvmrc` 26.15.1, `engines` `>=26.0.0`). CI and Cloudflare Pages both read `.nvmrc`. The site is static, so nothing changes at runtime

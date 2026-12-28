@@ -237,6 +237,7 @@ See `DEPLOYMENT.md` for full setup, `MIGRATION.md` for the Jekyll→Astro and St
 ## Security Conventions
 
 - No secrets or API keys in the repo — analytics IDs are public by design
+- CI scans the full git history with gitleaks ("Secret scan" job). Known public values are allowed by exact match in `.gitleaks.toml`. CodeQL runs through GitHub's default setup, so it has no workflow file
 - SearchModal renders Pagefind excerpts via safe text-node + `<mark>` element interpolation (parsed with `String.prototype.matchAll`), not via any raw-HTML injection sink
 
 ## MDX Gotchas

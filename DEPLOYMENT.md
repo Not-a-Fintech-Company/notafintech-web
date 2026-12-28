@@ -139,12 +139,11 @@ If needed, environment variables can be set in:
 
 ## Analytics
 
-Two analytics services are loaded in `src/layouts/BaseLayout.astro` (inline `<script is:inline async>` tags in the `<head>`):
+One analytics service is loaded in `src/layouts/BaseLayout.astro` (inline `<script is:inline async>` tags in the `<head>`):
 
 - **Plausible Analytics** — privacy-friendly, script ID: `pa-W0Dq5s5xrg0nZbo6PsWi5`
-- **Google Analytics 4** — measurement ID: `G-VJXL7WCFNM`
 
-To change or remove either, edit the script tags in `BaseLayout.astro`. The CSP in `public/_headers` allowlists both origins; update there too if you swap providers.
+To change or remove it, edit the script tags in `BaseLayout.astro`. The CSP in `public/_headers` allows its origin; update there too if you swap providers.
 
 ## Updating Content
 

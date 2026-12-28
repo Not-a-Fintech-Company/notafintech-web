@@ -7,6 +7,7 @@
 
 ### Security
 - Cleared 9 Dependabot alerts in `domutils` and `css-what` with npm `overrides` (plus `css-select` 7, which supports both). They come in through `svgo` and `node-html-parser`, which this site's builds don't use, and the built site is unchanged. Remove the overrides once those packages support the patched versions
+- CI now scans the full git history for secrets with gitleaks (#72). The first scan found no real secrets, only the IndexNow key, which is public by design and allowed in `.gitleaks.toml`
 
 ---
 

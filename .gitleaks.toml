@@ -1,0 +1,9 @@
+# Used by the "Secret scan" job in .github/workflows/ci.yml.
+# Run locally with: gitleaks git .
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "IndexNow key: public by design, served at /<key>.txt to verify site ownership"
+regexes = ['''^632bd8ad43764a609258eac08666fa83$''']
